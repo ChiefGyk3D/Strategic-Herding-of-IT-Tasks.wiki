@@ -1,1 +1,15 @@
-Welcome to the Strategic-Herding-of-IT-Tasks wiki!
+> Generated from docs/home.md at bbf3284. Edit the repository file, not the wiki.
+
+# Strategic Herding of IT Tasks
+
+SHIT is a portable, provider-neutral set of roles, packs and habits for working with AI assistants, with a small `shit` command that records the work and enforces the task lifecycle. These pages are generated from the `docs/` folder of the repository; edit the files there.
+
+## Read in this order
+
+- [Getting started](Getting-started): install the command and the role files.
+- [Command reference](Commands): every `shit` command.
+- [Configuration](Config): every setting, its default and its effect.
+- [FAQ](Faq): common questions and errors.
+- [Task lifecycle](Lifecycle): states and the legal moves between them.
+- [Exit codes](Exit-codes): what each code means.
+- [Threat model](Threat-model): boundaries and residual risks.

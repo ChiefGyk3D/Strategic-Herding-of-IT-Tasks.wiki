@@ -1,0 +1,25 @@
+> Generated from docs/queue.md at bbf3284. Edit the repository file, not the wiki.
+
+# Queue implementation
+
+[queue-spec.md](Queue-spec) defines queue behavior. This file names the shipped modules and persistence mapping without repeating that specification.
+
+| Module | Responsibility |
+|---|---|
+| `shit/store.py` | Schema, `BEGIN IMMEDIATE` transactions, graph operations, queue entries, leases, apply slots, replay-backed validation, and invariant checks. |
+| `shit/store_queue.py` | Project adapter, record-backed dependency milestones, audit-export guard, and bounded ambiguous-commit retry. |
+| `shit/queue.py` | Compatibility imports that expose the database queue adapter. |
+| `shit/queue_records.py` | Pure queue-entry and lease validation and replay. |
+| `shit/dependencies.py` | Pure dependency validation and canonical graph-change evidence. |
+
+Queue entries are rows in `queue_entries`; live leases are rows in `leases`; dependency edges are rows in `edges`; and apply reservations are rows in `apply_slots`. Each public mutation and its lifecycle effects use one database write transaction. The event and queue hash chains are exported after commit as described in [audit-export.md](Audit-export).
+
+Verified by `tests.test_store_queue_safety.OneTransactionTests.test_every_operation_is_exactly_one_write_transaction` and `tests.test_store_queue_safety.CrashTests.test_a_kill_at_every_stage_of_every_operation_leaves_nothing_half_written`.
+
+Claims use wrapper-generated 128-bit lease ids and increasing generations. Expiry is lazy at the start of a queue mutation. An expired dispatched claim returns to `ready`; an expired running claim moves to `failed`. Ending a lease removes its apply slots first.
+
+Verified by `tests.test_store_queue.OperationTests.test_a_dispatched_lease_that_expires_returns_to_ready`, `tests.test_store_queue.OperationTests.test_reclaim_is_human_only_and_a_running_lease_ends_failed`, and `tests.test_store_queue_safety.WriteOrderTests.test_the_lease_ends_after_its_slots_and_after_the_entry`.
+
+Apply slots are advisory coordination for cooperating callers. Target validation is point-in-time and does not bind a later filesystem write to the object checked at acquisition. See [store.md](Store) and [threat-model.md](Threat-model).
+
+The queue adapter is an API layer. The command-line parser currently exposes task, record, check, and audit commands, but no queue command group. Verified by `tests.test_cli_tasks.Cli.test_sqlite_backend_whole_flow_and_unified_store_commands`.

@@ -1,0 +1,75 @@
+> Generated from docs/store.md at bbf3284. Edit the repository file, not the wiki.
+
+# SQLite store
+
+**SELF-REVIEW:** This describes the shipped implementation. A human peer review is still required.
+
+SQLite is the only persistence backend. `shit/backend.py` always binds task and record operations to `shit/store_tasks.py` and queue and dependency operations to `shit/store_queue.py`. Configuration accepts only `backend = "sqlite"`; `busy_timeout_ms` is an integer from 0 through 600000 and defaults to 60000.
+
+Verified by `tests.test_cli_tasks.Cli.test_default_init_creates_sqlite_store` and `tests.test_cli_tasks.Cli.test_removed_file_backend_option_is_refused`.
+
+## Files and schema
+
+The database is `.shit/store.sqlite3`. Bodies written by the store adapter remain canonical JSON files at stable paths under `.shit/`: tasks in `tasks/`, reports in `reports/`, evidence metadata in `evidence/`, reviews in `reviews/`, and decisions in `decisions/`. The database schema also reserves record kinds `brief` and `handoff`, but `store_tasks.py` does not publish those kinds. The database `records` row stores each published body's kind, record id, task id, SHA-256 digest, byte size, and creation time. Reads verify the file against that row before parsing it.
+
+Verified by `tests.test_store_tasks.AddRecordTests.test_each_kind_writes_the_index_row_and_its_event_together` and `tests.test_store_check.FailureTests.test_an_altered_indexed_body_is_named_and_the_check_is_read_only`.
+
+Schema version 1 has these tables:
+
+| Table | Purpose |
+|---|---|
+| `meta` | Schema fingerprint and store metadata. |
+| `tasks` | Current lifecycle state, owner, timestamps, and blocking fields. |
+| `task_history` | Ordered lifecycle transitions. |
+| `events` | Append-only, hash-chained task and record events. |
+| `records` | Body identity by kind and id, with digest and size. |
+| `queue_entries` | Append-only, hash-chained queue facts and idempotency keys. |
+| `leases` | The current live lease for each claimed task. |
+| `edges` | Typed dependency edges. |
+| `apply_slots` | Current advisory target reservations. |
+
+Foreign keys, checks, triggers, the application id, schema version, and a pinned schema fingerprint guard the shape and internal relationships of the database. `verify(deep=True)` also runs `PRAGMA integrity_check`. These checks detect inconsistency; they do not authenticate a database against a same-user writer.
+
+Verified by `tests.test_store.FingerprintTests.test_untouched_store_verifies_and_fingerprint_is_stable`, `tests.test_store.FingerprintTests.test_altered_table_is_refused`, and `tests.test_store.VerifyTests.test_deep_check_runs_integrity_check`.
+
+## Opening and sidecars
+
+The store requires Python 3.11 or later and SQLite 3.37 or later. The `.shit` directory, database, and any `-wal`, `-shm`, or `-journal` sidecar must be owned by the effective user, must not be a symlink or multiply linked file, and must have only permitted owner bits. Opened file identities are checked against the paths. Sidecar replacement during open is retried once because SQLite can legitimately remove and recreate a sidecar; a second mismatch is exit code 5.
+
+Every connection enables foreign keys, WAL mode, full synchronous writes, the configured busy timeout, disabled trusted schema, recursive triggers, and autocommit mode. The defensive database flag is enabled when the Python runtime exposes it.
+
+Verified by `tests.test_store.ConnectSettingsTests.test_settings_read_back`, `tests.test_store.ConnectSettingsTests.test_defensive_flag_is_set_when_available`, `tests.test_store.ConfinementTests.test_sidecars_may_disappear_or_appear_between_lstat_and_open`, and `tests.test_store.ConfinementTests.test_wide_or_hard_linked_sidecar_is_refused`.
+
+Python's SQLite API cannot supply `O_NOFOLLOW` for the database open. A same-user process can race a checked path or replace a sidecar after the post-open check. The identity checks detect tested replacement windows, but they are not a security boundary against that process. Not covered by a test as a complete adversarial guarantee.
+
+## Transactions and errors
+
+All store writes use `write_transaction`, which starts with `BEGIN IMMEDIATE`, commits on success, and rolls back on every exception, including `KeyboardInterrupt`. This takes the writer reservation before reads used to decide a mutation. Queue operations keep their entry, lifecycle event, lease, edge, and slot changes in one such transaction. If a competing writer holds the reservation longer than `busy_timeout_ms`, the operation returns exit code 13. A commit error with an unknowable outcome closes the connection and returns exit code 8; the queue adapter retries up to three times with the same idempotency key and can reconcile by that key.
+
+Verified by `tests.test_store.TransactionTests.test_begin_immediate_is_used`, `tests.test_store.TransactionTests.test_rollback_on_any_exception`, `tests.test_store.TransactionTests.test_second_writer_blocks_then_gets_the_busy_code`, `tests.test_store_queue_safety.OneTransactionTests.test_every_operation_is_exactly_one_write_transaction`, and `tests.test_store_queue_safety.AmbiguousCommitTests.test_a_commit_that_landed_is_found_by_its_key_and_not_repeated`.
+
+The store-specific exit codes are 3 for rejected stored data, 4 for an illegal lifecycle or queue transition, 5 for confinement, 7 for a size or work bound, 8 for failed-closed verification or an ambiguous commit, 9 for a missing precondition, 10 for missing human approval, 12 for a refused lease, and 13 for a busy store. The complete command contract is in [exit-codes.md](Exit-codes).
+
+## Body publication
+
+A new body is serialized first, published at its final stable path with exclusive creation, and then indexed in the transaction. If a body already exists, byte-for-byte equality permits adoption after a prior interrupted publication; different bytes are refused. After commit the adapter reads the body again and compares its digest and size with the index. Body files are never silently overwritten.
+
+Verified by `tests.test_store_tasks.OneTransactionTests.test_a_fault_at_any_stage_rolls_everything_back` and `tests.test_store_check.FailureTests.test_an_altered_indexed_body_is_named_and_the_check_is_read_only`. Interrupted publication adoption and the post-commit reread are not covered by a specifically named test.
+
+## Queue and apply slots
+
+[queue-spec.md](Queue-spec) is the behavioral specification. [queue.md](Queue) maps that behavior to the implementation. Queue state is in database rows. Apply target keys are normalized repository-relative lexical names. Equal keys and ancestor or descendant keys conflict. Slot acquisition validates existing path components without following links, then stores all requested slots in the same transaction.
+
+An apply slot coordinates cooperating callers only. It does not retain a descriptor for the later write and does not stop a process from writing an undeclared target or replacing a checked component after acquisition. This point-in-time limitation is not covered by a test as a complete adversarial guarantee.
+
+Verified by `tests.test_store_queue_adapter.FlowTests.test_apply_targets_refuse_existing_symlinks_and_hard_links`, `tests.test_store_queue_adapter.FlowTests.test_same_physical_target_aliases_cannot_take_two_apply_slots`, and `tests.test_store_queue_safety.WriteOrderTests.test_an_apply_slot_is_taken_after_the_marker_and_released_by_the_finish`.
+
+## Audit, check, backup, and restore
+
+The database is authoritative. After adapter writes, `.shit/audit-export.txt` is refreshed as a deterministic copy of the event and queue chains. Writers first compare a fully verified export with the database. A database older than or divergent from the export is refused with exit code 8. See [audit-export.md](Audit-export).
+
+`shit check` opens one read snapshot, runs deep database and task invariants, verifies indexed bodies, reports queue and lease counts, and compares and verifies the audit export. It reports but does not repair. Opening SQLite may create normal WAL sidecars.
+
+Verified by `tests.test_store_check.ReportTests.test_a_consistent_store_reports_its_queue_and_its_export`, `tests.test_store_check.FailureTests.test_a_broken_invariant_is_named`, and `tests.test_store_check.FailureTests.test_an_altered_indexed_body_is_named_and_the_check_is_read_only`.
+
+The project supplies no backup command, restore command, snapshot selection, or backup reconciliation. A usable backup must keep `store.sqlite3`, the body directories, and `audit-export.txt` from one coordinated stopped-writer point. After an operator restores that set, `shit check` and `shit audit verify --database` can verify what was restored. They cannot prove freshness if the database and export were rolled back together. The coordinated backup procedure and stopped-writer requirement are not covered by a test.
