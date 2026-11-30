@@ -1,4 +1,4 @@
-> Generated from docs/privacy-scan.md at 8f8acd4. Edit the repository file, not the wiki.
+> Generated from docs/privacy-scan.md at 65af3f2. Edit the repository file, not the wiki.
 
 # shit privacy-scan
 
@@ -40,4 +40,4 @@ notes.md:1 deny-entry 1
 
 ## Limits and refusals
 
-A symlink, hard link, FIFO, socket or device in the tree exits 5. A file over 4 MiB, more than 20,000 files, more than 32 levels, a directory over 5,000 entries, over 256 MiB in total or a scan longer than 120 seconds exits 7, so a scan never reports a clean tree it did not read. The `[privacy] scan` setting is described in [config.md](Config). Exit codes are in [exit-codes.md](Exit-codes).
+An invalid or unsafe `.git` marker, or a repository root that changes during the scan setup, exits 5; a path with no repository marker exits 9. A symlink, hard link, FIFO, socket or device in the tree exits 5. A file over 4 MiB, more than 20,000 files, more than 32 levels, a directory over 5,000 entries, over 256 MiB in total or a scan longer than 120 seconds exits 7, so a scan never reports a clean tree it did not read. The `[privacy] scan` setting is described in [config.md](Config). Exit codes are in [exit-codes.md](Exit-codes).
