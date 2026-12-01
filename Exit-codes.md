@@ -1,4 +1,4 @@
-> Generated from docs/exit-codes.md at 65af3f2. Edit the repository file, not the wiki.
+> Generated from docs/exit-codes.md at 4ab61f6. Edit the repository file, not the wiki.
 
 # Exit Codes
 
@@ -98,13 +98,6 @@ For privacy scan findings, output contains only the file path and line number. I
 | `audit` | 8 | The export does not verify, or the database is older than, different from or has lost its export (replace the export only with `--accept-database`). |
 | `audit` | 9 | The store, the repository or the export file was not found. |
 | `audit` | 13 | The store was busy. |
-| `doctor` | 0 | All local readiness checks passed. |
-| `doctor` | 1 | An unexpected internal failure occurred. |
-| `doctor` | 2 | Doctor arguments are invalid. |
-| `doctor` | 5 | The configured root or log path violated confinement. |
-| `doctor` | 8 | Hook state could not be verified. |
-| `doctor` | 9 | A required local file or directory was not found. |
-| `doctor` | 11 | A required allowlisted subprocess or tool was unavailable. |
 | `privacy-scan` | 0 | No privacy rule matched. |
 | `privacy-scan` | 1 | An unexpected internal failure occurred. |
 | `privacy-scan` | 2 | Privacy-scan arguments are invalid. |

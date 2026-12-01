@@ -1,4 +1,4 @@
-> Generated from docs/getting-started.md at 65af3f2. Edit the repository file, not the wiki.
+> Generated from docs/getting-started.md at 4ab61f6. Edit the repository file, not the wiki.
 
 # Getting Started with Strategic Herding of IT Tasks
 
@@ -8,39 +8,9 @@ Strategic Herding of IT Tasks, or SHIT, is a small kit for working more clearly 
 
 ## Install in five minutes
 
-There are two parts: the `shit` command, and the role and pack files for your assistant. You need Python 3.11 or later and `git`. The command uses only the Python standard library.
+There are two parts: the `shit` command, and the role and pack files for your assistant. Follow the [installation guide](Install) for prerequisites, installation, updates and removal without administrator rights.
 
-### The `shit` command
-
-From the Git URL, with `pipx` (keeps it out of your other Python packages):
-
-```text
-pipx install git+https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks
-```
-
-With `pip`, preferably inside a virtual environment:
-
-```text
-python3 -m venv ~/shit-venv
-~/shit-venv/bin/pip install git+https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks
-```
-
-From a checkout (this also lets you edit and re-run it):
-
-```text
-git clone https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks
-cd Strategic-Herding-of-IT-Tasks
-pipx install .
-```
-
-Check it:
-
-```text
-shit --version
-shit --help
-```
-
-Without installing, run it from a checkout with `python3 -m shit --help`. Exit codes are in [exit-codes.md](Exit-codes). To start tracking work in a project, run `shit init` inside that project's Git repository, then `shit check`.
+After installing, run `shit init` inside your project's Git repository, then `shit check`. Exit codes are in [exit-codes.md](Exit-codes).
 
 ### Role and pack files
 

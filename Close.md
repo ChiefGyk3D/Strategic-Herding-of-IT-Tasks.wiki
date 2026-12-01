@@ -1,4 +1,4 @@
-> Generated from docs/close.md at 65af3f2. Edit the repository file, not the wiki.
+> Generated from docs/close.md at 4ab61f6. Edit the repository file, not the wiki.
 
 # shit close
 

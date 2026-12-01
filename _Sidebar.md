@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Getting started](Getting-started)
+- [Install](Install)
 - [FAQ](Faq)
 
 **Commands**
