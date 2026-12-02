@@ -9,6 +9,7 @@
 
 - [Command reference](Commands)
 - [init](Init)
+- [Sample task](Sample-task)
 - [task](Task)
 - [Records](Records)
 - [close](Close)
@@ -24,6 +25,7 @@
 **Store and queue**
 
 - [Store](Store)
+- [Persisted data](Persisted-data)
 - [Task lifecycle](Lifecycle)
 - [Schemas](Schemas)
 - [Queue](Queue)
