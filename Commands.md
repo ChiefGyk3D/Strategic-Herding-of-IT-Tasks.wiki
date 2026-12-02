@@ -1,4 +1,4 @@
-> Generated from docs/commands.md at 38fed32. Edit the repository file, not the wiki.
+> Generated from docs/commands.md at 7d194e6. Edit the repository file, not the wiki.
 
 # Command reference
 
@@ -16,6 +16,7 @@
 | `shit check` | verify the records in .shit/ are complete and valid | [audit-export.md](Audit-export) |
 | `shit audit` | export and verify the hash-chained audit record | [audit-export.md](Audit-export) |
 | `shit ready` | print the ready task ids | [idle-policy.md](Idle-policy) |
+| `shit pace-guard` | advise on dispatch pace | [pace-guard.md](Pace-guard) |
 | `shit idle` | the idle policy (idle check) | [idle-policy.md](Idle-policy) |
 | `shit privacy-scan` | scan the working tree for secrets and private terms | [privacy-scan.md](Privacy-scan) |
 | `shit threads` | print the request plan for pull request review threads | [threads.md](Threads) |
