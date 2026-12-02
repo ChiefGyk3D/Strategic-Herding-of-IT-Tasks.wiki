@@ -1,4 +1,4 @@
-> Generated from docs/team-testing.md at 4dc88a6. Edit the repository file, not the wiki.
+> Generated from docs/team-testing.md at b07df21. Edit the repository file, not the wiki.
 
 # Team testing pilot
 
@@ -28,7 +28,7 @@ Record pass, fail, or skipped for each row, along with the relevant exit code. S
 | Install | Version and help commands run successfully. | |
 | Update | Update completes and version command runs; source revision is recorded if available. | |
 | Uninstall | The selected installation is removed; retained data is understood. | |
-| Sample task | Human completes the documented lifecycle and compares results with the sample. Its `check` exits 9 for the documented missing project-wide records; privacy scan exits 0. | |
+| Sample task | Human completes the documented lifecycle and compares results with the sample. Its `check` and privacy scan both exit 0. | |
 | Human-only real task | Human completes, checks, reviews, and records the task and decision. | |
 | Optional AI-assisted task | Human verifies the assistant's work and records the decision, or marks this skipped. | |
 | Check and privacy-scan | Results match the documented expectations for the project; unexpected findings are reported safely. | |
@@ -38,7 +38,7 @@ Record pass, fail, or skipped for each row, along with the relevant exit code. S
 
 Stop the affected task; do not bypass a denied action or failed check. Consult the [exit code table](Exit-codes), including the command-specific entries. Report the version (`shit --version`), OS, Python version, install method, step and safe reproduction steps, and expected and actual behavior. Include the command and exit code if the command printed one. Use the test feedback or bug form, or your team's approved private channel if the report cannot safely be public.
 
-**Never paste secrets, internal hostnames, customer data, or private repository names** into a report. Review commands, paths, output, screenshots, and attachments before sharing; replace sensitive details with generic placeholders. A privacy scan reports paths and line numbers, which can themselves be sensitive. Do not paste matched content. Report security problems privately as described in [SECURITY.md](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/4dc88a6054bd221468286312abcac2a2a5645b3c/SECURITY.md).
+**Never paste secrets, internal hostnames, customer data, or private repository names** into a report. Review commands, paths, output, screenshots, and attachments before sharing; replace sensitive details with generic placeholders. A privacy scan reports paths and line numbers, which can themselves be sensitive. Do not paste matched content. Report security problems privately as described in [SECURITY.md](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/b07df2199d8e0765f70239411b2f8241f177370e/SECURITY.md).
 
 ## Known limitations
 

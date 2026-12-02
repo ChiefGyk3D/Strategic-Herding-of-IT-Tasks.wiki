@@ -1,4 +1,4 @@
-> Generated from docs/how-it-works.md at 4dc88a6. Edit the repository file, not the wiki.
+> Generated from docs/how-it-works.md at b07df21. Edit the repository file, not the wiki.
 
 # How SHIT takes work from a task to a change
 
@@ -62,7 +62,7 @@ shit check
 shit privacy-scan
 ```
 
-`check` examines project records, store and queue invariants, and the audit export; it reports rather than repairs. In the sample, close succeeds but `check` exits 9 with `rename: brief missing`, `rename: review header missing`, and `rename: cleanup report missing`. These are separate project-wide checks. `privacy-scan` is silent on success; a match exits 6 and reports a path and line number, not matching content. Neither check proves the change is correct or that a privacy scan found every sensitive value. See [privacy scan](Privacy-scan) and [audit export](Audit-export).
+`check` examines project records, store and queue invariants, and the audit export; it reports rather than repairs. The sample writes a brief, review header, and cleanup report as part of the lifecycle, so `check` exits 0 after close. `privacy-scan` is silent on success; a match exits 6 and reports a path and line number, not matching content. Neither check proves the change is correct or that a privacy scan found every sensitive value. See [privacy scan](Privacy-scan) and [audit export](Audit-export).
 
 ## Queue, leases, and apply coordination
 

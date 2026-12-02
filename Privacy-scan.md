@@ -1,4 +1,4 @@
-> Generated from docs/privacy-scan.md at 4dc88a6. Edit the repository file, not the wiki.
+> Generated from docs/privacy-scan.md at b07df21. Edit the repository file, not the wiki.
 
 # shit privacy-scan
 
