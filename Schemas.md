@@ -1,4 +1,4 @@
-> Generated from docs/schemas.md at e3b0f6b. Edit the repository file, not the wiki.
+> Generated from docs/schemas.md at b3cc9c8. Edit the repository file, not the wiki.
 
 # Record Schemas
 

@@ -1,6 +1,7 @@
 **Start**
 
 - [Home](Home)
+- [How it works](How-it-works)
 - [Getting started](Getting-started)
 - [Install](Install)
 - [FAQ](Faq)
