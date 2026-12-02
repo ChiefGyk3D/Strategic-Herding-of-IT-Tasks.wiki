@@ -1,4 +1,4 @@
-> Generated from docs/audit-export.md at b3cc9c8. Edit the repository file, not the wiki.
+> Generated from docs/audit-export.md at 38fed32. Edit the repository file, not the wiki.
 
 # SQLite audit export
 
