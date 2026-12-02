@@ -1,10 +1,12 @@
-> Generated from docs/getting-started.md at 7d194e6. Edit the repository file, not the wiki.
+> Generated from docs/getting-started.md at 4dc88a6. Edit the repository file, not the wiki.
 
 # Getting Started with Strategic Herding of IT Tasks
 
 ## What this is
 
 Strategic Herding of IT Tasks, or SHIT, is a small kit for working more clearly and safely with Claude, Codex, Copilot, or a local model. It provides roles, which are working modes such as implementer or reviewer, and packs, which are short topic-specific reference documents the assistant can load. This is a pilot, so its expected benefits are predictions that should be tested and measured rather than treated as proven results.
+
+For a structured coworker pilot, use the [team testing guide](Team-testing).
 
 ## Install in five minutes
 

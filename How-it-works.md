@@ -1,4 +1,4 @@
-> Generated from docs/how-it-works.md at 7d194e6. Edit the repository file, not the wiki.
+> Generated from docs/how-it-works.md at 4dc88a6. Edit the repository file, not the wiki.
 
 # How SHIT takes work from a task to a change
 

@@ -3,6 +3,7 @@
 - [Home](Home)
 - [How it works](How-it-works)
 - [Getting started](Getting-started)
+- [Team testing](Team-testing)
 - [Install](Install)
 - [FAQ](Faq)
 
