@@ -1,4 +1,4 @@
-> Generated from docs/lifecycle.md at bbc6cbc. Edit the repository file, not the wiki.
+> Generated from docs/lifecycle.md at 5165f7c. Edit the repository file, not the wiki.
 
 # Task Lifecycle
 
