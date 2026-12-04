@@ -1,4 +1,4 @@
-> Generated from docs/yardstick.md at 1266809. Edit the repository file, not the wiki.
+> Generated from docs/yardstick.md at bbc6cbc. Edit the repository file, not the wiki.
 
 # Yardstick report
 
