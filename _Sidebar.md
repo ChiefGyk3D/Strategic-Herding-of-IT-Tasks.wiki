@@ -54,3 +54,5 @@
 - [Pace guard](Pace-guard)
 
 - [Weekly quota meter](Quota)
+
+- [Merge watcher](Merge-watch)
