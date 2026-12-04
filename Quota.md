@@ -1,4 +1,4 @@
-> Generated from docs/quota.md at 8b61f76. Edit the repository file, not the wiki.
+> Generated from docs/quota.md at 06a51c2. Edit the repository file, not the wiki.
 
 # Weekly quota meter
 
