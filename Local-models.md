@@ -1,4 +1,4 @@
-> Generated from docs/local-models.md at 55071a7. Edit the repository file, not the wiki.
+> Generated from docs/local-models.md at 8b656eb. Edit the repository file, not the wiki.
 
 # Local models
 
@@ -83,7 +83,7 @@ The accepted values are `32768` for the default 32K profile and `65536` for the
 was NOT verified; use `ollama ps` to check the effective context after loading.
 The project does not yet have configuration keys or a runtime module for an
 endpoint or model name. That work is planned in issue 25 and the
-[local-model design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/55071a7eb689d5a0b415e0808c49bb9d1444a260/docs/design/local-model-tier.md). Until it lands, this setting
+[local-model design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/8b656eb7c6fa02797c7536d08b439dff73770723/docs/design/local-model-tier.md). Until it lands, this setting
 is validated configuration, not a connection from this edition to Ollama.
 
 ## macOS with Ollama
@@ -168,7 +168,7 @@ could change state. Never let a local model's answer decide a security question,
 approve access, dismiss a finding, or choose a security control.
 
 Resilience work, including truncation guards and honest fallback reporting, is
-tracked in the project issues and the [local-model design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/55071a7eb689d5a0b415e0808c49bb9d1444a260/docs/design/local-model-tier.md).
+tracked in the project issues and the [local-model design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/8b656eb7c6fa02797c7536d08b439dff73770723/docs/design/local-model-tier.md).
 
 ## Troubleshooting
 
