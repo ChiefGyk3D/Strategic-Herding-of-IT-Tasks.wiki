@@ -1,4 +1,4 @@
-> Generated from docs/team-testing.md at 8b656eb. Edit the repository file, not the wiki.
+> Generated from docs/team-testing.md at df8916e. Edit the repository file, not the wiki.
 
 # Team testing pilot
 
@@ -38,7 +38,7 @@ Record pass, fail, or skipped for each row, along with the relevant exit code. S
 
 Stop the affected task; do not bypass a denied action or failed check. Consult the [exit code table](Exit-codes), including the command-specific entries. Report the version (`shit --version`), OS, Python version, install method, step and safe reproduction steps, and expected and actual behavior. Include the command and exit code if the command printed one. Use the test feedback or bug form, or your team's approved private channel if the report cannot safely be public.
 
-**Never paste secrets, internal hostnames, customer data, or private repository names** into a report. Review commands, paths, output, screenshots, and attachments before sharing; replace sensitive details with generic placeholders. A privacy scan reports paths and line numbers, which can themselves be sensitive. Do not paste matched content. Report security problems privately as described in [SECURITY.md](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/8b656eb7c6fa02797c7536d08b439dff73770723/SECURITY.md).
+**Never paste secrets, internal hostnames, customer data, or private repository names** into a report. Review commands, paths, output, screenshots, and attachments before sharing; replace sensitive details with generic placeholders. A privacy scan reports paths and line numbers, which can themselves be sensitive. Do not paste matched content. Report security problems privately as described in [SECURITY.md](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/df8916edb00c89e1e6dc8f06c8eeb488e2e6e224/SECURITY.md).
 
 ## Known limitations
 
