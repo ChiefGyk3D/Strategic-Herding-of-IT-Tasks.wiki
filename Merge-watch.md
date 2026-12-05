@@ -1,8 +1,8 @@
-> Generated from docs/merge-watch.md at 5165f7c. Edit the repository file, not the wiki.
+> Generated from docs/merge-watch.md at 5844c4c. Edit the repository file, not the wiki.
 
 # Merge watcher
 
-This optional helper invokes an operator-supplied forge adapter from PATH. It does not implement a particular forge CLI: use an adapter you trust, with credentials configured for that adapter. Run from the project root, after adding this to `config.toml`:
+This optional helper invokes an operator-supplied forge adapter from PATH. A bundled [GitHub CLI adapter](Merge-watch-github) is available; you may also use another adapter you trust, with credentials configured for it. Run from the project root, after adding this to `config.toml`:
 
 ```toml
 [merge_watch]
@@ -16,7 +16,7 @@ env_pass = ["FORGE_TOKEN"]
 protect_paths = [".github/workflows/ci.yml", "scripts/ci/"]
 ```
 
-Run `python3 scripts/merge_watch.py 123 0123456789abcdef0123456789abcdef01234567` with the actual PR number and pinned lowercase commit SHA. The configured tracker repository is passed to the adapter. The watcher passes only `PATH`, `HOME`, `LANG`, `LC_ALL`, and `TMPDIR` when set, plus set variables explicitly named in `env_pass`. Name the forge credential in `env_pass` explicitly. Names must be unique uppercase letters, digits or underscores, start with a letter or underscore, and be at most 64 characters; at most 32 names are allowed. `LD_` and `PYTHON` prefixes, `PATH`, and `HOME` are prohibited. The adapter must protect credentials and never expose them in its outputs. Use a trusted PATH and adapter. No adapter is bundled.
+Run `python3 scripts/merge_watch.py 123 0123456789abcdef0123456789abcdef01234567` with the actual PR number and pinned lowercase commit SHA. The configured tracker repository is passed to the adapter. The watcher passes only `PATH`, `HOME`, `LANG`, `LC_ALL`, and `TMPDIR` when set, plus set variables explicitly named in `env_pass`. Name the forge credential in `env_pass` explicitly. Names must be unique uppercase letters, digits or underscores, start with a letter or underscore, and be at most 64 characters; at most 32 names are allowed. `LD_` and `PYTHON` prefixes, `PATH`, and `HOME` are prohibited. The adapter must protect credentials and never expose them in its outputs. Use a trusted PATH and adapter. The GitHub adapter accepts only GH_TOKEN or GITHUB_TOKEN as credentials.
 
 `protect_paths` defaults to an empty list, which turns the whole feature off; a pull request can then change the gate. When the list is non-empty, `config.toml` and `scripts/merge_watch.py` are always protected by a built-in baseline that cannot be removed from the list. The recommended list is the gate workflow and the scripts it calls. Configure up to 64 unique relative paths, each at most 200 characters, using ASCII letters, digits, dot, dash, underscore and forward slash; leading slashes, empty components and `..` components are rejected. A trailing slash protects a directory and its descendants. Paths are normalized and matched case-sensitively, without globs: case-only differences do not match. Unicode look-alikes and trailing slashes in changed paths are invalid adapter answers. Only changed protected paths are considered, so a separate `judge_changed_only` setting would duplicate the default behavior. To allow a particular protected change, append `--allow-gate-change HEAD` with the exact pinned lowercase head; the watcher prints a fixed message when it uses the allowance.
 
@@ -48,7 +48,7 @@ Rejecting non-finite JSON constants during parsing is defense in depth: later re
 
 ## Gate workflow grammar (adapter validation, stage 2)
 
-The grammar check is **not enforced yet**. The adapter response is validated, but workflow content is not parsed; see the [gate workflow grammar design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/5165f7cecf81479e96039bb592b724c332364b86/docs/design/gate-workflow-grammar.md). A non-empty `gate_files` enables its configuration: at most 16 unique relative ASCII file paths, each at most 200 characters, with no leading slash, empty or `..` component, NUL, or trailing slash. Each must be covered by an explicit `protect_paths` exact entry or directory prefix; the built-in baseline does not count.
+The grammar check is **not enforced yet**. The adapter response is validated, but workflow content is not parsed; see the [gate workflow grammar design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/5844c4c5191e8748f87e1bde168c869b722a2908/docs/design/gate-workflow-grammar.md). A non-empty `gate_files` enables its configuration: at most 16 unique relative ASCII file paths, each at most 200 characters, with no leading slash, empty or `..` component, NUL, or trailing slash. Each must be covered by an explicit `protect_paths` exact entry or directory prefix; the built-in baseline does not count.
 
 When enabled and absent, `grammar_interpreters` defaults to `["python3", "bash"]` (at most 16 unique lowercase ASCII slugs) and `grammar_flags` defaults to `["-e"]` (at most 16 unique flags beginning with `-` or `--` followed by an ASCII letter or digit and then ASCII letters, digits or dashes). `grammar_setup_installers` defaults to `[]`, making setup attestation unavailable; it permits at most 8 unique lowercase ASCII slugs. Slugs and flags are at most 64 characters. `grammar_max_bytes` defaults to 65536, range 1024–262144; `grammar_max_lines` defaults to 2000, range 10–20000. Limits are integers, not booleans. These defaults are applied only when enabled.
 
