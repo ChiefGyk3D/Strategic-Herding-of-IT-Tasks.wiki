@@ -1,4 +1,4 @@
-> Generated from docs/records.md at df8916e. Edit the repository file, not the wiki.
+> Generated from docs/records.md at 434f6fe. Edit the repository file, not the wiki.
 
 # Records: evidence, report, review, decision
 

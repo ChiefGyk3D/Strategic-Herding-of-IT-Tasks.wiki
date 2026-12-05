@@ -1,4 +1,4 @@
-> Generated from docs/install.md at df8916e. Edit the repository file, not the wiki.
+> Generated from docs/install.md at 434f6fe. Edit the repository file, not the wiki.
 
 # Install without administrator rights
 

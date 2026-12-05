@@ -1,4 +1,4 @@
-> Generated from docs/config.md at df8916e. Edit the repository file, not the wiki.
+> Generated from docs/config.md at 434f6fe. Edit the repository file, not the wiki.
 
 # Configuration
 
