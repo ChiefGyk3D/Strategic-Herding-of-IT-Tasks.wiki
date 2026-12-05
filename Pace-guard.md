@@ -1,4 +1,4 @@
-> Generated from docs/pace-guard.md at 5844c4c. Edit the repository file, not the wiki.
+> Generated from docs/pace-guard.md at 360cc98. Edit the repository file, not the wiki.
 
 # Advisory dispatch pace guard
 

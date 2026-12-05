@@ -1,4 +1,4 @@
-> Generated from docs/queue-spec.md at 5844c4c. Edit the repository file, not the wiki.
+> Generated from docs/queue-spec.md at 360cc98. Edit the repository file, not the wiki.
 
 # Queue behavior specification
 
