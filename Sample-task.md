@@ -1,4 +1,4 @@
-> Generated from docs/sample-task.md at f2a5acc. Edit the repository file, not the wiki.
+> Generated from docs/sample-task.md at ce0e17f. Edit the repository file, not the wiki.
 
 # Run a sample task
 
@@ -294,6 +294,7 @@ store: queue 0 tasks
 store: pending 0, leases 0 live, 0 past expiry
 store: snapshot events 9, queue 0
 store: audit export verified (events 9, queue 0)
+approval-tier: unset
 check: ok (1 task)
 [exit 0]
 

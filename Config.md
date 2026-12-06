@@ -1,4 +1,4 @@
-> Generated from docs/config.md at f2a5acc. Edit the repository file, not the wiki.
+> Generated from docs/config.md at ce0e17f. Edit the repository file, not the wiki.
 
 # Configuration
 
@@ -13,6 +13,12 @@ The whole file is checked on every command that reads settings, by `shit/config.
 | Key | Default | Effect |
 |---|---|---|
 | `schema_version` | none, required | Must be the integer `1`. Any other value is refused. |
+
+## `[approval]`
+
+| Key | Default | Effect |
+|---|---|---|
+| `no_key_ack_days` | `90` | Integer from 1 to 365; expiry duration for a no-key acknowledgement. See [Approval tier record](Approval). |
 
 ## `[queue_providers]`
 

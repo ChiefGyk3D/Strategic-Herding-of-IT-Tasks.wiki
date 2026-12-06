@@ -1,4 +1,4 @@
-> Generated from docs/home.md at f2a5acc. Edit the repository file, not the wiki.
+> Generated from docs/home.md at ce0e17f. Edit the repository file, not the wiki.
 
 # Strategic Herding of IT Tasks
 
@@ -17,3 +17,5 @@ SHIT is a portable, provider-neutral set of roles, packs and habits for working 
 - [Threat model](Threat-model): boundaries and residual risks.
 
 The optional [pace guard](Pace-guard) provides advisory dispatch warnings.
+
+- [Approval tier record](Approval)

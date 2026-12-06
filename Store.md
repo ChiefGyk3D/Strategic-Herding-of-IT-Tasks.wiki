@@ -1,4 +1,4 @@
-> Generated from docs/store.md at f2a5acc. Edit the repository file, not the wiki.
+> Generated from docs/store.md at ce0e17f. Edit the repository file, not the wiki.
 
 # SQLite store
 

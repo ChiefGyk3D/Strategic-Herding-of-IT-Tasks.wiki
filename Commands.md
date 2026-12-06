@@ -1,4 +1,4 @@
-> Generated from docs/commands.md at f2a5acc. Edit the repository file, not the wiki.
+> Generated from docs/commands.md at ce0e17f. Edit the repository file, not the wiki.
 
 # Command reference
 
@@ -6,6 +6,7 @@
 
 | Command | What it does | Page |
 |---|---|---|
+| `shit approval` | record or inspect the approval tier | [approval.md](Approval) |
 | `shit store` | migrate a verified store | [store.md](Store) |
 | `shit init` | create the .shit store | [init.md](Init) |
 | `shit task` | create, show or move a task | [task.md](Task) |
