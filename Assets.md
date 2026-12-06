@@ -1,4 +1,4 @@
-> Generated from docs/assets.md at 1c29cf7. Edit the repository file, not the wiki.
+> Generated from docs/assets.md at cbcc492. Edit the repository file, not the wiki.
 
 # shit assets
 

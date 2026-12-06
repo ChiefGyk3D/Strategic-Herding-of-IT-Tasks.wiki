@@ -1,4 +1,4 @@
-> Generated from docs/commands.md at 1c29cf7. Edit the repository file, not the wiki.
+> Generated from docs/commands.md at cbcc492. Edit the repository file, not the wiki.
 
 # Command reference
 
@@ -6,6 +6,7 @@
 
 | Command | What it does | Page |
 |---|---|---|
+| `shit doctor` | check local project readiness | [doctor.md](Doctor) |
 | `shit approval` | record or inspect the approval tier | [approval.md](Approval) |
 | `shit store` | migrate a verified store | [store.md](Store) |
 | `shit init` | create the .shit store | [init.md](Init) |
@@ -38,3 +39,7 @@ Settings for every command live in [config.md](Config).
 6. `shit privacy-scan` before you publish anything.
 
 `tests/test_docs.py` also checks that no document names a `shit` command that is not routed.
+
+## Doctor
+
+Run `shit doctor` for read-only readiness checks; see [doctor](Doctor).

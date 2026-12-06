@@ -1,4 +1,4 @@
-> Generated from docs/approval.md at 1c29cf7. Edit the repository file, not the wiki.
+> Generated from docs/approval.md at cbcc492. Edit the repository file, not the wiki.
 
 # Approval tier record
 
@@ -11,6 +11,6 @@ The approval commands record an optional no-key acknowledgement in a local chain
 
 Status lines are `approval-tier: unset`, `approval-tier: no-key (acknowledged YYYY-MM-DD)`, or `approval-tier: no-key (expired YYYY-MM-DD)`. `shit check` also prints the status and fails verification for a damaged chain. A missing record is fine.
 
-Acknowledgements expire after `[approval] no_key_ack_days` days (default 90, range 1–365). Revocation takes effect immediately. See the [hardware-key gate design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/1c29cf75ecbbb53b395c47a0a0f9308f041d35b1/docs/design/hardware-key-gate.md).
+Acknowledgements expire after `[approval] no_key_ack_days` days (default 90, range 1–365). Revocation takes effect immediately. See the [hardware-key gate design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/cbcc492d7eccde654cfc19f27c51046b0e08f539/docs/design/hardware-key-gate.md).
 
 Writers hold an exclusive lock while verifying and appending, and sync both files. An incomplete final log record or an unchained final record is ignored and removed by the next writer. The store directory is opened once and child files are opened relative to that directory descriptor without following symlinks.

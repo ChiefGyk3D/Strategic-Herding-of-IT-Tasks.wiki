@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 1c29cf7. Edit the repository file, not the wiki.
+> Generated from docs/home.md at cbcc492. Edit the repository file, not the wiki.
 
 # Strategic Herding of IT Tasks
 
@@ -10,6 +10,7 @@ SHIT is a portable, provider-neutral set of roles, packs and habits for working 
 - [Records](Records): add evidence, reports, reviews and decisions, including review tool labels.
 - [Getting started](Getting-started): install the command and the role files.
 - [Team testing](Team-testing): run a small coworker pilot and report feedback.
+- [Doctor](Doctor): check local readiness without writing.
 - [Command reference](Commands): every `shit` command.
 - [Configuration](Config): every setting, its default and its effect.
 - [FAQ](Faq): common questions and errors.

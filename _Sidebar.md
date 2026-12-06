@@ -10,6 +10,7 @@
 **Commands**
 
 - [Command reference](Commands)
+- [Doctor](Doctor)
 - [init](Init)
 - [Sample task](Sample-task)
 - [task](Task)
