@@ -1,4 +1,4 @@
-> Generated from docs/faq.md at bd113ef. Edit the repository file, not the wiki.
+> Generated from docs/faq.md at 59b9bb2. Edit the repository file, not the wiki.
 
 # FAQ
 

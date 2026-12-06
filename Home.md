@@ -1,4 +1,4 @@
-> Generated from docs/home.md at bd113ef. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 59b9bb2. Edit the repository file, not the wiki.
 
 # Strategic Herding of IT Tasks
 

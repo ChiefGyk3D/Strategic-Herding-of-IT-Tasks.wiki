@@ -1,4 +1,4 @@
-> Generated from docs/secrets-backends.md at bd113ef. Edit the repository file, not the wiki.
+> Generated from docs/secrets-backends.md at 59b9bb2. Edit the repository file, not the wiki.
 
 # Optional AI provider secret references
 
