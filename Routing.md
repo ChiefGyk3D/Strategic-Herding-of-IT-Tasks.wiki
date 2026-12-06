@@ -1,4 +1,4 @@
-> Generated from docs/routing.md at 434f6fe. Edit the repository file, not the wiki.
+> Generated from docs/routing.md at bd113ef. Edit the repository file, not the wiki.
 
 # Configurable model routing
 
