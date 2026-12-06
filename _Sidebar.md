@@ -14,6 +14,7 @@
 - [init](Init)
 - [Sample task](Sample-task)
 - [task](Task)
+- [Attach](Attach)
 - [run](Run)
 - [Records](Records)
 - [close](Close)

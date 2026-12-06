@@ -1,4 +1,4 @@
-> Generated from docs/commands.md at a7a061e. Edit the repository file, not the wiki.
+> Generated from docs/commands.md at d43fc63. Edit the repository file, not the wiki.
 
 # Command reference
 
@@ -16,6 +16,7 @@
 | `shit queue retry` | retry a failed task | [queue.md](Queue) |
 | `shit approval` | record or inspect the approval tier | [approval.md](Approval) |
 | `shit store` | migrate a verified store | [store.md](Store) |
+| `shit attach` | record a work attachment | [attach.md](Attach) |
 | `shit init` | create the .shit store | [init.md](Init) |
 | `shit task` | create, show or move a task | [task.md](Task) |
 | `shit evidence` | add or show an evidence record | [records.md](Records) |
