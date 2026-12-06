@@ -1,4 +1,4 @@
-> Generated from docs/commands.md at 73c1aff. Edit the repository file, not the wiki.
+> Generated from docs/commands.md at b9f5c17. Edit the repository file, not the wiki.
 
 # Command reference
 
@@ -7,6 +7,12 @@
 | Command | What it does | Page |
 |---|---|---|
 | `shit doctor` | check local project readiness | [doctor.md](Doctor) |
+| `shit queue` | inspect the queue, hold tasks or retry failed tasks | [queue.md](Queue) |
+| `shit queue status` | show queue state and failure counts | [queue.md](Queue) |
+| `shit queue graph` | show task dependencies | [queue.md](Queue) |
+| `shit queue list` | list tasks, optionally filtered by state | [queue.md](Queue) |
+| `shit queue hold` | place a task on owner hold | [queue.md](Queue) |
+| `shit queue retry` | retry a failed task | [queue.md](Queue) |
 | `shit approval` | record or inspect the approval tier | [approval.md](Approval) |
 | `shit store` | migrate a verified store | [store.md](Store) |
 | `shit init` | create the .shit store | [init.md](Init) |
