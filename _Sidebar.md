@@ -14,6 +14,7 @@
 - [init](Init)
 - [Sample task](Sample-task)
 - [task](Task)
+- [run](Run)
 - [Records](Records)
 - [close](Close)
 - [privacy-scan](Privacy-scan)

@@ -1,4 +1,4 @@
-> Generated from docs/config.md at b9f5c17. Edit the repository file, not the wiki.
+> Generated from docs/config.md at a7a061e. Edit the repository file, not the wiki.
 
 # Configuration
 
@@ -237,3 +237,7 @@ Optional standalone watcher settings; the gate, method, forge CLI and required c
 For example, `bash -n scripts/check.sh` and `python3 --version scripts/check.py` can exit successfully without running the protected script.
 
 A pull request can add a sibling module that shadows an import and exits successfully before a protected Python check runs. Similar sibling files can affect other interpreters, so protecting only the script file is insufficient. List its containing directory as a directory entry such as `scripts/ci/`; a root-level script requires `./` to protect the whole repository.
+
+## `[run]`
+
+`[run]` accepts `timeout`, a recommended launcher timeout in seconds from 1 to 86400 (default 600). SHIT exports this value and never launches the tool.

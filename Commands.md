@@ -1,4 +1,4 @@
-> Generated from docs/commands.md at b9f5c17. Edit the repository file, not the wiki.
+> Generated from docs/commands.md at a7a061e. Edit the repository file, not the wiki.
 
 # Command reference
 
@@ -6,6 +6,7 @@
 
 | Command | What it does | Page |
 |---|---|---|
+| `shit run` | export a task plan through an adapter | [run.md](Run) |
 | `shit doctor` | check local project readiness | [doctor.md](Doctor) |
 | `shit queue` | inspect the queue, hold tasks or retry failed tasks | [queue.md](Queue) |
 | `shit queue status` | show queue state and failure counts | [queue.md](Queue) |
