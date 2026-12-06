@@ -1,4 +1,4 @@
-> Generated from docs/persisted-data.md at 0ed5b64. Edit the repository file, not the wiki.
+> Generated from docs/persisted-data.md at 7414bd8. Edit the repository file, not the wiki.
 
 # Data stored by SHIT
 

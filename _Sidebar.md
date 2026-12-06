@@ -12,6 +12,7 @@
 - [Command reference](Commands)
 - [Doctor](Doctor)
 - [init](Init)
+- [Prune](Prune)
 - [Privacy hook](Hooks)
 - [Sample task](Sample-task)
 - [task](Task)

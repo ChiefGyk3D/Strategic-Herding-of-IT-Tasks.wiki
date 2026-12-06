@@ -1,4 +1,4 @@
-> Generated from docs/commands.md at 0ed5b64. Edit the repository file, not the wiki.
+> Generated from docs/commands.md at 7414bd8. Edit the repository file, not the wiki.
 
 # Command reference
 
@@ -32,6 +32,7 @@
 | `shit quota` | read weekly quota pace | [quota.md](Quota) |
 | `shit idle` | the idle policy (idle check) | [idle-policy.md](Idle-policy) |
 | `shit privacy-scan` | scan the working tree for secrets and private terms | [privacy-scan.md](Privacy-scan) |
+| `shit prune` | preview the project store, or save and delete it | [prune.md](Prune) |
 | `shit threads` | print the request plan for pull request review threads | [threads.md](Threads) |
 | `shit yardstick` | print measured counts and labeled estimates for the project | [yardstick.md](Yardstick) |
 | `shit assets` | list or copy the packaged role, pack, prompt and template files | [assets.md](Assets) |
