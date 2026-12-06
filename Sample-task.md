@@ -1,4 +1,4 @@
-> Generated from docs/sample-task.md at cdbdaf7. Edit the repository file, not the wiki.
+> Generated from docs/sample-task.md at 1c29cf7. Edit the repository file, not the wiki.
 
 # Run a sample task
 
@@ -17,6 +17,8 @@ export PYTHONPATH="$SHIT_CHECKOUT"
 A person runs every command below, makes the change, inspects both files and the test output, and decides whether to accept it. The CLI requires the `wrapper` actor for the two lifecycle transitions; setting the label does not start a subprocess or verify who ran the command. The Python command makes the same edit a person could make in an editor. Before recording the review, inspect `greeting.py`, `test_greeting.py`, and `test-output.txt` yourself.
 
 This is real output from a local run. Timestamps and the test duration will differ. The sample writes the brief, review header, and cleanup report by hand. The issue is a fictional example, and the hashes in the header are synthetic because this disposable repository has no commits. `check` exits 0. The privacy scan is silent on success.
+
+Because the brief assigns cleanup, close requires a `## Cleanup` section in the report describing the cleanup and retained work.
 
 ```text
 $ git init -q
@@ -140,6 +142,9 @@ PACKS LOADED: none
 TREE: n-a - disposable uncommitted sample
 NOT VERIFIED: External CI was not run.
 LOCAL-LLM: n/a - human work
+
+## Cleanup
+Cleaned up the work area: no temporary work files needed removal before review; kept the sample project and test output for review.
 EOF
 [exit 0]
 
