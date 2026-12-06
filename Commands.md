@@ -1,4 +1,4 @@
-> Generated from docs/commands.md at 500b452. Edit the repository file, not the wiki.
+> Generated from docs/commands.md at f2a5acc. Edit the repository file, not the wiki.
 
 # Command reference
 
