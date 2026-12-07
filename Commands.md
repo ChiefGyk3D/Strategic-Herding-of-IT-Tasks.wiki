@@ -1,4 +1,4 @@
-> Generated from docs/commands.md at 7414bd8. Edit the repository file, not the wiki.
+> Generated from docs/commands.md at 617d6ef. Edit the repository file, not the wiki.
 
 # Command reference
 
@@ -53,3 +53,5 @@ Settings for every command live in [config.md](Config).
 ## Doctor
 
 Run `shit doctor` for read-only readiness checks; see [doctor](Doctor).
+
+For the optional external plan launcher, see [launcher.md](Launcher). It is not installed with the package.
