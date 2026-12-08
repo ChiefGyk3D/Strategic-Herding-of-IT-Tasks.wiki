@@ -1,4 +1,4 @@
-> Generated from docs/idle-policy.md at 99afb6e. Edit the repository file, not the wiki.
+> Generated from docs/idle-policy.md at b9d50bd. Edit the repository file, not the wiki.
 
 # Idle policy
 
