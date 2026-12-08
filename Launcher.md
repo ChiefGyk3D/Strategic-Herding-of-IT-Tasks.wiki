@@ -1,4 +1,4 @@
-> Generated from docs/launcher.md at 617d6ef. Edit the repository file, not the wiki.
+> Generated from docs/launcher.md at c18d571. Edit the repository file, not the wiki.
 
 # Optional external launcher
 
@@ -53,3 +53,5 @@ A child can escape cleanup by creating a new session with `setsid`. Same-UID att
 The wall-clock timeout starts after a successful spawn. A filesystem that never answers a lookup, such as a caller-created FUSE mount, can block spawning indefinitely. The caller must use trusted filesystems for cwd and PATH directories. SIGTERM, SIGINT, and SIGHUP set an interruption flag during spawn, which is honored when Popen returns.
 
 Overrides are limited to 64 entries of at most 256 characters each.
+
+Text-only adapter plans are not launchable.
