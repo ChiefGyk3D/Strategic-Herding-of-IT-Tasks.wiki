@@ -1,4 +1,4 @@
-> Generated from docs/team-testing.md at 7673fcd. Edit the repository file, not the wiki.
+> Generated from docs/team-testing.md at 97137da. Edit the repository file, not the wiki.
 
 # Team testing pilot
 
@@ -38,7 +38,7 @@ Record pass, fail, or skipped for each row, along with the relevant exit code. S
 
 Stop the affected task; do not bypass a denied action or failed check. Consult the [exit code table](Exit-codes), including the command-specific entries. Report the version (`shit --version`), OS, Python version, install method, step and safe reproduction steps, and expected and actual behavior. Include the command and exit code if the command printed one. Use the test feedback or bug form, or your team's approved private channel if the report cannot safely be public.
 
-**Never paste secrets, internal hostnames, customer data, or private repository names** into a report. Review commands, paths, output, screenshots, and attachments before sharing; replace sensitive details with generic placeholders. A privacy scan reports paths and line numbers, which can themselves be sensitive. Do not paste matched content. Report security problems privately as described in [SECURITY.md](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/7673fcdc226631b85ac0a5454f20dba018259775/SECURITY.md).
+**Never paste secrets, internal hostnames, customer data, or private repository names** into a report. Review commands, paths, output, screenshots, and attachments before sharing; replace sensitive details with generic placeholders. A privacy scan reports paths and line numbers, which can themselves be sensitive. Do not paste matched content. Report security problems privately as described in [SECURITY.md](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/97137dac16519f594a0e6a684976fed81cb2eeb0/SECURITY.md).
 
 ## Known limitations
 
@@ -62,3 +62,7 @@ Assign a pilot lead, a human-only tester, and a second tester who can also try t
 ## Triage
 
 The pilot lead reviews each report, removes sensitive information from the sharing path, and proposes labels such as `bug`, `documentation`, `usability`, or `question` and a priority. These are suggested labels, not a claim that they already exist. Stop the affected test and notify the lead for data exposure, unexpected data loss, or a blocked safety check; use the private security reporting path when appropriate. The maintainer decides priority, whether the pilot can resume, and whether to fix, defer, or close each item after consulting the testers. Do not publish sensitive details in a public issue.
+
+## Standalone test modules
+
+Test helpers bootstrap the repository path before importing the package. The standalone module sweep includes dispatch and queue tests by default and runs at most four modules concurrently. Set `SHIT_TEST_EACH_MODULE=all` to sweep all test modules.
