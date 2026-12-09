@@ -1,4 +1,4 @@
-> Generated from docs/attach.md at 97137da. Edit the repository file, not the wiki.
+> Generated from docs/attach.md at deda7c3. Edit the repository file, not the wiki.
 
 # shit attach
 
