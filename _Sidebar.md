@@ -61,6 +61,8 @@
 
 - [Pace guard](Pace-guard)
 
+- [Text guard](Text-guard)
+
 - [Weekly quota meter](Quota)
 
 - [Digest wrapper](Digest)

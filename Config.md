@@ -1,4 +1,4 @@
-> Generated from docs/config.md at 450c141. Edit the repository file, not the wiki.
+> Generated from docs/config.md at 505d49e. Edit the repository file, not the wiki.
 
 # Configuration
 
@@ -192,6 +192,21 @@ Optional advisory hook; see [pace-guard.md](Pace-guard).
 | `pace_file` | none | Optional JSON source under `.shit/`; must resolve to a different path from `log_path`. |
 | `log_max_bytes` | `1048576` | Maximum log size in bytes (1 to 10000000). Logging stops at the cap; advice continues. Existing logs must have owner-only permissions. |
 | `max_age_seconds` | `1800` | Maximum age of the source in seconds, an integer from 0 to 10000000. |
+
+## `[text_guard]`
+
+Optional hook for long issue and pull request text; see [text-guard.md](Text-guard). Off by default.
+
+| Key | Default | Effect |
+|---|---|---|
+| `enabled` | `false` | Enable the guard. |
+| `mode` | `"warn"` | `warn` reports and allows; `block` denies. |
+| `max_chars` | `400` | A body longer than this needs evidence. Integer from 1 to 1000000. |
+| `local_commands` | `["ollama"]` | Command names whose run earlier in the turn counts as evidence: 1 to 16 names of letters, digits, `.`, `_` and `-`. |
+| `marker` | `"local-llm"` | The word before `: n/a` in the opt-out line. A lowercase word of letters, digits and `-`. |
+| `allowed_reasons` | `code`, `implementation`, `state-change`, `security`, `credentials`, `verbatim` | Words the opt-out reason must contain: 1 to 32 lowercase words; `-` matches a space. |
+| `log_path` | `.shit/text-guard.jsonl` | Confined decision log path (counts and labels only). |
+| `log_max_bytes` | `1048576` | Maximum log size in bytes (1 to 10000000). Logging stops at the cap; the decision continues. |
 
 ## `[secrets.PROVIDER]`
 
