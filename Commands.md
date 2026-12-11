@@ -1,4 +1,4 @@
-> Generated from docs/commands.md at 19e03bb. Edit the repository file, not the wiki.
+> Generated from docs/commands.md at 450c141. Edit the repository file, not the wiki.
 
 # Command reference
 
@@ -32,6 +32,7 @@
 | `shit ready` | print the ready task ids | [idle-policy.md](Idle-policy) |
 | `shit pace-guard` | advise on dispatch pace | [pace-guard.md](Pace-guard) |
 | `shit quota` | read weekly quota pace | [quota.md](Quota) |
+| `shit digest` | save big captured output and print a capped digest | [digest.md](Digest) |
 | `shit idle` | the idle policy (idle check) | [idle-policy.md](Idle-policy) |
 | `shit privacy-scan` | scan the working tree for secrets and private terms | [privacy-scan.md](Privacy-scan) |
 | `shit prune` | preview the project store, or save and delete it | [prune.md](Prune) |
@@ -73,4 +74,4 @@ Dispatch defaults are CLI and idle: 100 items and 60 seconds; report: 10 items a
 
 ## Hardware-key diagnostic: needs the owner's key for the hands-on step
 
-After independent review of the diagnostic interface, run `sh tools/approval-hands-on.sh` from the repository root with a compatible physical key attached. It creates and cleans up throwaway keys and prints a notice and one line of non-secret signature facts. The output is not physical-key evidence unless the key type starts with `sk-`. The script uses fixed system tool paths; automated tests substitute tools only in a temporary copy. This is a diagnostic, not an authorization decision; see the [stage 2 plan](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/19e03bb20a96bfbada9c426887b634a5fb46cfcd/docs/design/hardware-key-gate-stage2-plan.md#needs-the-owners-physical-key).
+After independent review of the diagnostic interface, run `sh tools/approval-hands-on.sh` from the repository root with a compatible physical key attached. It creates and cleans up throwaway keys and prints a notice and one line of non-secret signature facts. The output is not physical-key evidence unless the key type starts with `sk-`. The script uses fixed system tool paths; automated tests substitute tools only in a temporary copy. This is a diagnostic, not an authorization decision; see the [stage 2 plan](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/450c141ee766a13273a2e60571c3372b8de36acf/docs/design/hardware-key-gate-stage2-plan.md#needs-the-owners-physical-key).

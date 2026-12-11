@@ -1,4 +1,4 @@
-> Generated from docs/persisted-data.md at 19e03bb. Edit the repository file, not the wiki.
+> Generated from docs/persisted-data.md at 450c141. Edit the repository file, not the wiki.
 
 # Data stored by SHIT
 
@@ -12,6 +12,7 @@ The store is local project state under `.shit/`. Add it to `.gitignore` if it mu
 | `store.sqlite3-wal`, `store.sqlite3-shm`, `store.sqlite3-journal` | SQLite sidecars when needed. |
 | `lock` | Project lock file. |
 | `tasks/`, `evidence/`, `reports/`, `reviews/`, `decisions/` | Canonical JSON bodies, named by record ID. |
+| `digests/` | Full captured output saved by `shit digest` when it exceeds the threshold, one file per run, mode 0600. See [digest.md](Digest). |
 | `audit-export.txt` | Deterministic export of the database event and queue hash chains. |
 
 Optional user-supplied `config.toml` lives at the project root, outside `.shit/`; `shit init` does not create it. See [config.md](Config).
