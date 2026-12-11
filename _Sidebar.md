@@ -1,6 +1,7 @@
 **Start**
 
 - [Home](Home)
+- [Design principles](Design-principles)
 - [Roadmap](Roadmap)
 - [How it works](How-it-works)
 - [Getting started](Getting-started)

@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 2c16c3c. Edit the repository file, not the wiki.
+> Generated from docs/home.md at f02b0d0. Edit the repository file, not the wiki.
 
 # Strategic Herding of IT Tasks
 
@@ -6,6 +6,7 @@ SHIT is a portable, provider-neutral set of roles, packs and habits for working 
 
 ## Read in this order
 
+- [Design principles](Design-principles): weigh confidentiality, integrity and availability in every change.
 - [Roadmap](Roadmap): the MVP definition and measured targets.
 - [How it works](How-it-works): follow a task from creation through review and closure.
 - [Records](Records): add evidence, reports, reviews and decisions, including review tool labels.
