@@ -1,4 +1,4 @@
-> Generated from docs/launcher.md at d103754. Edit the repository file, not the wiki.
+> Generated from docs/launcher.md at 19e03bb. Edit the repository file, not the wiki.
 
 # Optional external launcher
 
