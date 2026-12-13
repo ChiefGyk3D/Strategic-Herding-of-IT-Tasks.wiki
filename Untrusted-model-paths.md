@@ -1,4 +1,4 @@
-> Generated from docs/untrusted-model-paths.md at 6b64222. Edit the repository file, not the wiki.
+> Generated from docs/untrusted-model-paths.md at a6358f0. Edit the repository file, not the wiki.
 
 # Untrusted model paths
 
@@ -6,9 +6,10 @@ The model-path registry is a code-built map of every function in `shit/` that ca
 model. Untrusted text includes issue text, comments, logs, web pages, continuous-integration output, files
 another person can write, and a previous model's output.
 
-The registry is `MODEL_PATHS` in `shit/model_paths.py`. It is currently empty. This edition has adapters that
-validate text and prepare command plans, but code under `shit/` does not start those commands, call a model
-service, or open a network connection. Preparing an argument array is not a model call.
+The registry is `MODEL_PATHS` in `shit/model_paths.py`. It has one row: the optional local model client
+(`shit/local_model.py`, [design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/a6358f04ff20b86dcd52e6f66d960328c6f718b0/docs/design/local-model-tier.md)). This edition has adapters that validate text and
+prepare command plans, but code under `shit/` does not start those commands. Preparing an argument array is not
+a model call. The local client is the only module allowed to import `http.client`, and it is off by default.
 
 ## Register a path
 

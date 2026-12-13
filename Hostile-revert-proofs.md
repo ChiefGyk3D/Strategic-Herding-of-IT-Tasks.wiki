@@ -1,4 +1,4 @@
-> Generated from docs/hostile-revert-proofs.md at 6b64222. Edit the repository file, not the wiki.
+> Generated from docs/hostile-revert-proofs.md at a6358f0. Edit the repository file, not the wiki.
 
 # Revert proofs for the hostile fixtures
 

@@ -1,4 +1,4 @@
-> Generated from docs/local-models.md at 6b64222. Edit the repository file, not the wiki.
+> Generated from docs/local-models.md at a6358f0. Edit the repository file, not the wiki.
 
 # Local models
 
@@ -81,10 +81,40 @@ context_tokens = 32768
 The accepted values are `32768` for the default 32K profile and `65536` for the
 64K opt-in profile. Whether this value must match a per-request Ollama `num_ctx`
 was NOT verified; use `ollama ps` to check the effective context after loading.
-The project does not yet have configuration keys or a runtime module for an
-endpoint or model name. That work is planned in issue 25 and the
-[local-model design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/6b64222bdcf77b62a8292dfa601341a792435701/docs/design/local-model-tier.md). Until it lands, this setting
-is validated configuration, not a connection from this edition to Ollama.
+To let this edition call the server, turn the tier on in your own environment,
+outside any repository (everything is off until you do), and name the model in
+`config.toml`:
+
+```console
+export SHIT_LOCAL_MODEL_ENABLED=1
+export SHIT_LOCAL_MODEL_ENDPOINT=http://127.0.0.1:11434
+export SHIT_LOCAL_MODEL_HOSTS=127.0.0.1:11434
+```
+
+```toml
+[local_model]
+context_tokens = 32768
+model = "example-model"
+```
+
+Why the environment: `config.toml` can sit in a repository you did not write,
+and a repository must not decide where your command output is sent. So whether
+the tier is on, the endpoint, the trusted host and port, and the cleartext
+opt-in are read only from your environment. Nothing is trusted by default, not
+even this machine: a loopback port may be some other service, so the endpoint
+must match a `host:port` you listed in `SHIT_LOCAL_MODEL_HOSTS`. If a repository
+sets `enabled`, `endpoint` or `allow_cleartext`, the value is ignored and
+`shit digest` says so on standard error (key names only) and, unless you enabled
+the tier yourself, reports `requested=local fallback=repo-settings-ignored`.
+
+The client posts to `/api/generate` with `stream` false and the options
+`num_ctx` and `num_predict` (Ollama API documentation, read 2026-12-11).
+Used today only by `shit digest` with `mode = "local"`. A down, slow or
+refusing server is not an error: you get the plain digest and the header says
+why. The full key list is in [config](Config), the rules in the
+[design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/a6358f04ff20b86dcd52e6f66d960328c6f718b0/docs/design/local-model-tier.md). Plain `http` to a host other than this
+machine needs `SHIT_LOCAL_MODEL_ALLOW_CLEARTEXT=1` in your environment; prefer a
+TLS front end.
 
 ## macOS with Ollama
 
@@ -168,7 +198,7 @@ could change state. Never let a local model's answer decide a security question,
 approve access, dismiss a finding, or choose a security control.
 
 Resilience work, including truncation guards and honest fallback reporting, is
-tracked in the project issues and the [local-model design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/6b64222bdcf77b62a8292dfa601341a792435701/docs/design/local-model-tier.md).
+tracked in the project issues and the [local-model design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/a6358f04ff20b86dcd52e6f66d960328c6f718b0/docs/design/local-model-tier.md).
 
 ## Troubleshooting
 

@@ -1,4 +1,4 @@
-> Generated from docs/threat-model-diagram.md at 6b64222. Edit the repository file, not the wiki.
+> Generated from docs/threat-model-diagram.md at a6358f0. Edit the repository file, not the wiki.
 
 # SHIT threat model diagrams
 

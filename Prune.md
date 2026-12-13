@@ -1,4 +1,4 @@
-> Generated from docs/prune.md at 6b64222. Edit the repository file, not the wiki.
+> Generated from docs/prune.md at a6358f0. Edit the repository file, not the wiki.
 
 # Prune
 
