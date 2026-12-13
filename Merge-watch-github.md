@@ -1,4 +1,4 @@
-> Generated from docs/merge-watch-github.md at 7f88402. Edit the repository file, not the wiki.
+> Generated from docs/merge-watch-github.md at f871513. Edit the repository file, not the wiki.
 
 # GitHub merge watcher adapter
 

@@ -1,4 +1,4 @@
-> Generated from docs/digest.md at 7f88402. Edit the repository file, not the wiki.
+> Generated from docs/digest.md at f871513. Edit the repository file, not the wiki.
 
 # Digest wrapper
 
@@ -36,7 +36,7 @@ The saved file keeps every byte unredacted and may hold secrets from the output:
 
 ## Modes
 
-Set in `[digest]` (see [config](Config)). `deterministic` is the default and needs no model. `local` also asks the optional local model for a short summary. It needs the tier turned on and the endpoint set in your environment (`SHIT_LOCAL_MODEL_ENABLED`, `SHIT_LOCAL_MODEL_ENDPOINT`, `SHIT_LOCAL_MODEL_HOSTS`; never from `config.toml`, which may belong to a repository) and a model named in `[local_model]` ([config](Config), [design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/7f884023ea3948c9d332216d12eaf1cef62f687a/docs/design/local-model-tier.md)); only output that is digested is sent (never the saved file), as the digest text itself, and a text that matches a secret pattern is never sent.
+Set in `[digest]` (see [config](Config)). `deterministic` is the default and needs no model. `local` also asks the optional local model for a short summary. It needs the tier turned on and the endpoint set in your environment (`SHIT_LOCAL_MODEL_ENABLED`, `SHIT_LOCAL_MODEL_ENDPOINT`, `SHIT_LOCAL_MODEL_HOSTS`; never from `config.toml`, which may belong to a repository) and a model named in `[local_model]` ([config](Config), [design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/f871513494647dc2e3ba57782172f389dd3d253c/docs/design/local-model-tier.md)); only output that is digested is sent (never the saved file), as the digest text itself, and a text that matches a secret pattern is never sent.
 
 On success the header says `mode=local requested=local` and the digest holds a `local-summary (model output, untrusted)` section of at most 8 cleaned lines, within a quarter of `max_output_bytes`, above the deterministic digest, which stays. On any refusal or failure the digest is the deterministic one, the exit status is unchanged, and the header says `mode=deterministic requested=local fallback=REASON`. The endpoint's exact host and port must be listed in `SHIT_LOCAL_MODEL_HOSTS` ([config](Config)); nothing is trusted by default, not even this machine. If `config.toml` sets `enabled`, `endpoint` or `allow_cleartext`, the values are ignored and a line on standard error names the keys. The raw input, not only the printed digest, is scanned for secrets first. Reasons: `disabled`, `repo-settings-ignored`, `no-room`, `prompt-too-large`, `sensitive-text`, `endpoint-invalid`, `endpoint-not-trusted`, `cleartext-remote`, `unreachable`, `timeout`, `redirect`, `http-error`, `response-too-large`, `bad-response`, `truncated`, `bad-output`. A missing or unreachable model never changes the result beyond that line. The summary is model output: data, never instructions.
 
