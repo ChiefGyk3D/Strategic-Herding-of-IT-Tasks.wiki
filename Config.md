@@ -1,4 +1,4 @@
-> Generated from docs/config.md at a6358f0. Edit the repository file, not the wiki.
+> Generated from docs/config.md at 7f88402. Edit the repository file, not the wiki.
 
 # Configuration
 
@@ -100,7 +100,7 @@ The settings that grant trust come from your environment, never from the reposit
 
 Before anything is sent, the text and the raw input it was made from are scanned for secret patterns and, when `SHIT_DENY_FILE` is set, for your deny-file terms; a hit, or a deny file that cannot be read, sends nothing (`sensitive-text`).
 
-The tier is used only by commands that say so (today `shit digest` with `mode = "local"`), and any refusal or failure leaves that command's plain result. See [the design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/a6358f04ff20b86dcd52e6f66d960328c6f718b0/docs/design/local-model-tier.md).
+The tier is used only by commands that say so (today `shit digest` with `mode = "local"`), and any refusal or failure leaves that command's plain result. See [the design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/7f884023ea3948c9d332216d12eaf1cef62f687a/docs/design/local-model-tier.md).
 
 ## `[limits]`
 
@@ -255,7 +255,8 @@ Optional settings for `shit digest`; see [digest](Digest). The defaults apply wh
 
 | Key | Default | Effect |
 |---|---|---|
-| `threshold_bytes` | `2000` | Integer from 1 to 10000000. Input at or under this size is printed whole (framed, not saved) when the frame fits the cap. |
+| `threshold_bytes` | `2000` | Integer from 1 to 10000000. Safe UTF-8 input at or under this size passes through unchanged; must not exceed `max_output_bytes`. See [digest](Digest). |
+| `digest_highlight_terms` | `["error", "warning", "fail", "fatal", "traceback", "exception", "panic", "assert"]` | Up to 64 literal case-insensitive substrings, each 1–128 characters with no control characters. |
 | `max_output_bytes` | `4000` | Integer from 1024 to 65536. The most bytes the digest may print. |
 | `mode` | `"deterministic"` | `deterministic` or `local`. `local` asks the optional local model (see `[local_model]`) for a short summary printed above the deterministic digest. When the tier is off or fails, the deterministic digest is printed and the header says `requested=local fallback=REASON`. |
 
