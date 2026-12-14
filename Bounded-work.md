@@ -1,4 +1,4 @@
-> Generated from docs/bounded-work.md at f871513. Edit the repository file, not the wiki.
+> Generated from docs/bounded-work.md at 96b4fd2. Edit the repository file, not the wiki.
 
 # Bounded work
 
