@@ -1,4 +1,4 @@
-> Generated from docs/commands.md at 96b4fd2. Edit the repository file, not the wiki.
+> Generated from docs/commands.md at 914aba6. Edit the repository file, not the wiki.
 
 # Command reference
 
@@ -75,4 +75,4 @@ Dispatch defaults are CLI and idle: 100 items and 60 seconds; report: 10 items a
 
 ## Hardware-key diagnostic: needs the owner's key for the hands-on step
 
-After independent review of the diagnostic interface, run `sh tools/approval-hands-on.sh` from the repository root with a compatible physical key attached. It creates and cleans up throwaway keys and prints a notice and one line of non-secret signature facts. The output is not physical-key evidence unless the key type starts with `sk-`. The script uses fixed system tool paths; automated tests substitute tools only in a temporary copy. This is a diagnostic, not an authorization decision; see the [stage 2 plan](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/96b4fd293b915143e5456e9d1acbbf2b8fea9cd6/docs/design/hardware-key-gate-stage2-plan.md#needs-the-owners-physical-key).
+After independent review of the diagnostic interface, run `sh tools/approval-hands-on.sh` from the repository root with a compatible physical key attached. It creates and cleans up throwaway keys and prints a notice and one line of non-secret signature facts. The output is not physical-key evidence unless the key type starts with `sk-`. The script uses fixed system tool paths; automated tests substitute tools only in a temporary copy. This is a diagnostic, not an authorization decision; see the [stage 2 plan](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/914aba6b9b41e7752d9f94d2421bdea2620fc6d3/docs/design/hardware-key-gate-stage2-plan.md#needs-the-owners-physical-key).

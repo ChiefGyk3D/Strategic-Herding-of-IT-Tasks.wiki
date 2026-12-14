@@ -1,4 +1,4 @@
-> Generated from docs/merge-watch.md at 96b4fd2. Edit the repository file, not the wiki.
+> Generated from docs/merge-watch.md at 914aba6. Edit the repository file, not the wiki.
 
 # Merge watcher
 
@@ -113,7 +113,7 @@ Each output line is fixed; notices `gate change allowance used` and `setup line 
 | 12 | `gate workflow refused: unsupported command; needs a human` | The workflow failed grammar inspection | Review the class below |
 
 
-The [grammar design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/96b4fd293b915143e5456e9d1acbbf2b8fea9cd6/docs/design/gate-workflow-grammar.md) and [setup-line attestation](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/96b4fd293b915143e5456e9d1acbbf2b8fea9cd6/docs/design/gate-workflow-grammar.md#setup-line-attestation-and-refusal) explain the accepted forms and their limits. A human must review a refusal:
+The [grammar design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/914aba6b9b41e7752d9f94d2421bdea2620fc6d3/docs/design/gate-workflow-grammar.md) and [setup-line attestation](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/914aba6b9b41e7752d9f94d2421bdea2620fc6d3/docs/design/gate-workflow-grammar.md#setup-line-attestation-and-refusal) explain the accepted forms and their limits. A human must review a refusal:
 
 - **Workflow shape:** the workflow has a form the inspector cannot safely traverse. It refuses because execution might be hidden. Move commands into a protected script, or use an attestation for an eligible setup line.
 - **Expression:** an expression can change execution at runtime. It refuses because static inspection cannot establish its result. Use a protected script with literal inputs, or an attestation for an eligible setup line.
