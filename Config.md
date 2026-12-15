@@ -1,4 +1,4 @@
-> Generated from docs/config.md at de9c6d6. Edit the repository file, not the wiki.
+> Generated from docs/config.md at 536c9ab. Edit the repository file, not the wiki.
 
 # Configuration
 
@@ -100,7 +100,7 @@ The settings that grant trust come from your environment, never from the reposit
 
 Before anything is sent, the text and the raw input it was made from are scanned for secret patterns and, when `SHIT_DENY_FILE` is set, for your deny-file terms; a hit, or a deny file that cannot be read, sends nothing (`sensitive-text`).
 
-The tier is used only by commands that say so (today `shit digest` with `mode = "local"`), and any refusal or failure leaves that command's plain result. See [the design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/de9c6d6d76f5ffb420657e138bb2a9cbcc47f534/docs/design/local-model-tier.md).
+The tier is used only by commands that say so (today `shit digest` with `mode = "local"`), and any refusal or failure leaves that command's plain result. See [the design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/536c9ab97f673b88735b047465b9cd06a0bafbcc/docs/design/local-model-tier.md).
 
 ## `[limits]`
 
@@ -173,6 +173,8 @@ Optional task-to-model routing; routing is off when the table is absent. Names a
 | `gated_models` | `{}` | Table of model name to reason. These are returned only as ask-first suggestions, never automatic choices. |
 | `pace_threshold` | none | Non-negative number. When current pace is strictly above it, `pace_models` replaces the primary list. With none, pace switching is off. |
 | `web_read_roles` | `[]` | Role slugs allowed to use `web-read`; an empty list refuses it. |
+| `live_host_roles` | `[]` | Role slugs allowed to use `live-host`; an empty list refuses it. |
+| `no_network_models` | `[]` | Models whose worker has no network. Each must be in `models`; a `live-host` route listing one is refused. |
 | `tasks` | `{}` | One sub-table per task class, `[routing.tasks.CLASS]`, described below. |
 
 ### Task route keys

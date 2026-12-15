@@ -1,4 +1,4 @@
-> Generated from docs/task.md at de9c6d6. Edit the repository file, not the wiki.
+> Generated from docs/task.md at 536c9ab. Edit the repository file, not the wiki.
 
 # shit task
 
