@@ -1,4 +1,4 @@
-> Generated from docs/exit-codes.md at 914aba6. Edit the repository file, not the wiki.
+> Generated from docs/exit-codes.md at de9c6d6. Edit the repository file, not the wiki.
 
 # Exit Codes
 
