@@ -1,4 +1,4 @@
-> Generated from docs/adapters.md at eb4e06c. Edit the repository file, not the wiki.
+> Generated from docs/adapters.md at 405fe51. Edit the repository file, not the wiki.
 
 # Adapters
 

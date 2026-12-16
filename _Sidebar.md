@@ -59,6 +59,7 @@
 - [Threat model diagrams](Threat-model-diagram)
 - [Hostile fixtures](Hostile-fixtures)
 - [Hostile revert proofs](Hostile-revert-proofs)
+- [Fail-closed hook wrapper](Failclosed)
 
 - [Pace guard](Pace-guard)
 
