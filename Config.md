@@ -1,4 +1,4 @@
-> Generated from docs/config.md at 536c9ab. Edit the repository file, not the wiki.
+> Generated from docs/config.md at af9e2b3. Edit the repository file, not the wiki.
 
 # Configuration
 
@@ -100,7 +100,7 @@ The settings that grant trust come from your environment, never from the reposit
 
 Before anything is sent, the text and the raw input it was made from are scanned for secret patterns and, when `SHIT_DENY_FILE` is set, for your deny-file terms; a hit, or a deny file that cannot be read, sends nothing (`sensitive-text`).
 
-The tier is used only by commands that say so (today `shit digest` with `mode = "local"`), and any refusal or failure leaves that command's plain result. See [the design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/536c9ab97f673b88735b047465b9cd06a0bafbcc/docs/design/local-model-tier.md).
+The tier is used only by commands that say so (today `shit digest` with `mode = "local"`), and any refusal or failure leaves that command's plain result. See [the design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/af9e2b318ddce19224eebe6c9eaa5a064b86b357/docs/design/local-model-tier.md).
 
 ## `[limits]`
 
@@ -308,8 +308,8 @@ The dispatcher reads this table and `[routing]` from the validated project `conf
 | `on_report` | `false` | Run a bounded dispatch pass after adding a report. |
 | `task_class` | `implementer-well-specified` | Known routing task class used for each dispatch. |
 
-`[run] adapter` selects the adapter for dispatch: `prompt`, `codex`, `claude`,
-or `copilot`. It has no default; dispatch requires one. `[dispatch] export_dir`
+`[run] adapter` selects the adapter for dispatch: `antigravity`, `prompt`,
+`codex`, `claude`, or `copilot`. It has no default; dispatch requires one. `[dispatch] export_dir`
 is an absolute path to a directory directly under the project's `.shit` directory;
 the default is `.shit/exports`. The directory must be owned by the caller and
 must not be a symlink or writable by group or others. Exported plans are as
