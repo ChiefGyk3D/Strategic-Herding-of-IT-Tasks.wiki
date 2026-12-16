@@ -1,4 +1,4 @@
-> Generated from docs/config.md at 405fe51. Edit the repository file, not the wiki.
+> Generated from docs/config.md at ac6e8df. Edit the repository file, not the wiki.
 
 # Configuration
 
@@ -100,7 +100,7 @@ The settings that grant trust come from your environment, never from the reposit
 
 Before anything is sent, the text and the raw input it was made from are scanned for secret patterns and, when `SHIT_DENY_FILE` is set, for your deny-file terms; a hit, or a deny file that cannot be read, sends nothing (`sensitive-text`).
 
-The tier is used only by commands that say so (today `shit digest` with `mode = "local"`), and any refusal or failure leaves that command's plain result. See [the design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/405fe51bd1d37becd54911a5b571f1171167a97c/docs/design/local-model-tier.md).
+The tier is used only by commands that say so (today `shit digest` with `mode = "local"`), and any refusal or failure leaves that command's plain result. See [the design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/ac6e8df72ddf56d53d471df079983192aa9a401c/docs/design/local-model-tier.md).
 
 ## `[limits]`
 
@@ -346,3 +346,23 @@ Optional policy for `shit dispatch-check` (see [dispatch-check.md](Dispatch-chec
 | `require_capabilities` | `{}` | Table mapping `"*"` or a configured worker kind to a non-empty list of control names from `shit.adapters.CONTROLS` that the client must declare at `"prevention"` level. |
 | `strict_brief_format` | `false` | Also validate the brief against the full structured `shit.brief` contract. |
 | `enforce_on_run` | `false` | Also run the `[dispatch_check]` policy inside `shit run` before exporting a plan. |
+
+## `[pool_guard]`
+
+Optional policy for `shit pool-guard` (see [pool-guard.md](Pool-guard)). The same table can live in a standalone `.toml` or `.json` file passed with `--config FILE`, which may hold only `schema_version` and `pool_guard` and is limited to 64 KiB; inside `.shit/config.toml` it shares that file's 8 KiB limit. Unknown keys, duplicate keys, `NaN` and out-of-range numbers are rejected, and a corrupt policy always makes the gate exit 2.
+
+| Key | Default | Effect |
+|---|---|---|
+| `mode` | `"block"` | `block`, `warn` or `off`. |
+| `spread_pct` | `8.0` | Number above 0 and at most 100: deny when the target pool's weekly percent is this many points above the coolest eligible worker pool. |
+| `short_window_hot_pct` | `80.0` | Short-window percent at or above which the short-window rule applies. |
+| `short_window_cool_pct` | `50.0` | Short-window percent below which a worker pool counts as cool; must be below the hot value. |
+| `weekly_high_pct` | `70.0` | Weekly percent at or above which a pool is denied while an eligible worker pool is below it; must be below `lockdown_pct`. |
+| `lockdown_pct` | `95.0` | Weekly percent at or above which a pool is no longer eligible for work. |
+| `stale_seconds` | `1800` | Positive number: older readings, or readings dated over 300 seconds ahead, are unknown. |
+| `fail_closed_on_missing` | `false` | `true` denies when usage is unknown; `false` allows with a notice on standard error. |
+| `snapshot_path` | none | Path to the read-only JSON usage snapshot. |
+| `pools` | none | Up to 32 pools, each a table with `role`, `priority`, `command_hint`, `match_models` and `match_commands`. |
+| `default_pool` | none | Pool used when a subagent call names no matching model. |
+| `exempt_subagents` | `[]` | Subagent types allowed unless the target pool is at lockdown. |
+| `security_exempt_flags` | `["--class security", "--class=security", "--class security-review"]` | Flags that make a shell command immune from balance blocks when they appear, once and unquoted, among that command's own arguments; also names the structured task classes that count as security. See [pool-guard.md](Pool-guard). |

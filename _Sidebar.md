@@ -21,6 +21,7 @@
 - [Attach](Attach)
 - [run](Run)
 - [Dispatch check](Dispatch-check)
+- [Pool guard](Pool-guard)
 - [External launcher](Launcher)
 - [Records](Records)
 - [close](Close)
