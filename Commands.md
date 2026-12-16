@@ -1,4 +1,4 @@
-> Generated from docs/commands.md at af9e2b3. Edit the repository file, not the wiki.
+> Generated from docs/commands.md at eb4e06c. Edit the repository file, not the wiki.
 
 # Command reference
 
@@ -8,6 +8,7 @@
 |---|---|---|
 | `shit run` | export a task plan through an adapter | [run.md](Run) |
 | `shit dispatch` | run one bounded dispatch pass | [Dispatch](#dispatch) |
+| `shit dispatch-check` | check a worker brief and client policy before launching a worker | [dispatch-check.md](Dispatch-check) |
 | `shit doctor` | check local project readiness | [doctor.md](Doctor) |
 | `shit queue` | inspect the queue, hold tasks or retry failed tasks | [queue.md](Queue) |
 | `shit queue enqueue` | add an open task to the queue | [queue.md](Queue) |
@@ -75,4 +76,4 @@ Dispatch defaults are CLI and idle: 100 items and 60 seconds; report: 10 items a
 
 ## Hardware-key diagnostic: needs the owner's key for the hands-on step
 
-After independent review of the diagnostic interface, run `sh tools/approval-hands-on.sh` from the repository root with a compatible physical key attached. It creates and cleans up throwaway keys and prints a notice and one line of non-secret signature facts. The output is not physical-key evidence unless the key type starts with `sk-`. The script uses fixed system tool paths; automated tests substitute tools only in a temporary copy. This is a diagnostic, not an authorization decision; see the [stage 2 plan](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/af9e2b318ddce19224eebe6c9eaa5a064b86b357/docs/design/hardware-key-gate-stage2-plan.md#needs-the-owners-physical-key).
+After independent review of the diagnostic interface, run `sh tools/approval-hands-on.sh` from the repository root with a compatible physical key attached. It creates and cleans up throwaway keys and prints a notice and one line of non-secret signature facts. The output is not physical-key evidence unless the key type starts with `sk-`. The script uses fixed system tool paths; automated tests substitute tools only in a temporary copy. This is a diagnostic, not an authorization decision; see the [stage 2 plan](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/eb4e06c8116862ad8360decd75e3eb8ae6839f89/docs/design/hardware-key-gate-stage2-plan.md#needs-the-owners-physical-key).
