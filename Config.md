@@ -1,4 +1,4 @@
-> Generated from docs/config.md at ac6e8df. Edit the repository file, not the wiki.
+> Generated from docs/config.md at 88a3a1f. Edit the repository file, not the wiki.
 
 # Configuration
 
@@ -100,7 +100,7 @@ The settings that grant trust come from your environment, never from the reposit
 
 Before anything is sent, the text and the raw input it was made from are scanned for secret patterns and, when `SHIT_DENY_FILE` is set, for your deny-file terms; a hit, or a deny file that cannot be read, sends nothing (`sensitive-text`).
 
-The tier is used only by commands that say so (today `shit digest` with `mode = "local"`), and any refusal or failure leaves that command's plain result. See [the design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/ac6e8df72ddf56d53d471df079983192aa9a401c/docs/design/local-model-tier.md).
+The tier is used only by commands that say so (today `shit digest` with `mode = "local"`), and any refusal or failure leaves that command's plain result. See [the design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/88a3a1f51cf81b413cab451ffdb5cf75cf290f4b/docs/design/local-model-tier.md).
 
 ## `[limits]`
 
@@ -362,6 +362,8 @@ Optional policy for `shit pool-guard` (see [pool-guard.md](Pool-guard)). The sam
 | `stale_seconds` | `1800` | Positive number: older readings, or readings dated over 300 seconds ahead, are unknown. |
 | `fail_closed_on_missing` | `false` | `true` denies when usage is unknown; `false` allows with a notice on standard error. |
 | `snapshot_path` | none | Path to the read-only JSON usage snapshot. |
+| `highwater_path` | none | Optional JSON file for peak usage per pool and window. Relative paths start in the working directory. Omit to disable state reads and writes. |
+| `highwater_jitter_seconds` | `60.0` | Maximum difference in reset times for the same window, from 0 through 3600 seconds inclusive. |
 | `pools` | none | Up to 32 pools, each a table with `role`, `priority`, `command_hint`, `match_models` and `match_commands`. |
 | `default_pool` | none | Pool used when a subagent call names no matching model. |
 | `exempt_subagents` | `[]` | Subagent types allowed unless the target pool is at lockdown. |

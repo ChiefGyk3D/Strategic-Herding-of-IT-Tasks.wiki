@@ -1,4 +1,4 @@
-> Generated from docs/text-guard.md at ac6e8df. Edit the repository file, not the wiki.
+> Generated from docs/text-guard.md at 88a3a1f. Edit the repository file, not the wiki.
 
 # Text guard
 
