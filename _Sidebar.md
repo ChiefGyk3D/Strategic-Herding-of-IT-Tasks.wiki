@@ -39,6 +39,7 @@
 
 - [Store](Store)
 - [Persisted data](Persisted-data)
+- [Memory](Memory)
 - [Task lifecycle](Lifecycle)
 - [Schemas](Schemas)
 - [Queue](Queue)
