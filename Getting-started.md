@@ -1,4 +1,4 @@
-> Generated from docs/getting-started.md at 2046fe0. Edit the repository file, not the wiki.
+> Generated from docs/getting-started.md at 90cb950. Edit the repository file, not the wiki.
 
 # Getting Started with Strategic Herding of IT Tasks
 

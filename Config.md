@@ -1,4 +1,4 @@
-> Generated from docs/config.md at 2046fe0. Edit the repository file, not the wiki.
+> Generated from docs/config.md at 90cb950. Edit the repository file, not the wiki.
 
 # Configuration
 
@@ -100,7 +100,7 @@ The settings that grant trust come from your environment, never from the reposit
 
 Before anything is sent, the text and the raw input it was made from are scanned for secret patterns and, when `SHIT_DENY_FILE` is set, for your deny-file terms; a hit, or a deny file that cannot be read, sends nothing (`sensitive-text`).
 
-The tier is used only by commands that say so (today `shit digest` with `mode = "local"`), and any refusal or failure leaves that command's plain result. See [the design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/2046fe0aed2fbf5d69e7fe382ddc0e60f31a9e04/docs/design/local-model-tier.md).
+The tier is used only by commands that say so (today `shit digest` with `mode = "local"`), and any refusal or failure leaves that command's plain result. See [the design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/90cb95040f63dc453ea107134c999d8e39bce970/docs/design/local-model-tier.md).
 
 ## `[limits]`
 
