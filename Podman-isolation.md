@@ -1,4 +1,4 @@
-> Generated from docs/podman-isolation.md at 67c856c. Edit the repository file, not the wiki.
+> Generated from docs/podman-isolation.md at d2549f1. Edit the repository file, not the wiki.
 
 # Rootless Podman worker isolation
 

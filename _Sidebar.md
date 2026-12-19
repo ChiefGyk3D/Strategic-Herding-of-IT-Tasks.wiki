@@ -50,6 +50,7 @@
 
 - [Local models](Local-models)
 - [Routing](Routing)
+- [Multi-pool load balancing](Pool-balance)
 - [Adapters](Adapters)
 - [Reviewer tiers](Reviewer-tiers)
 - [Model-output validation](Model-output-validation)

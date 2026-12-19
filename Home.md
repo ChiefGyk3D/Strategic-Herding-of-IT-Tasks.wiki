@@ -1,4 +1,4 @@
-> Generated from docs/home.md at 67c856c. Edit the repository file, not the wiki.
+> Generated from docs/home.md at d2549f1. Edit the repository file, not the wiki.
 
 # Strategic Herding of IT Tasks
 
@@ -23,5 +23,7 @@ SHIT is a portable, provider-neutral set of roles, packs and habits for working 
 - [Pre-PR review gate](Review-gate): enforce adversarial review evidence before PR creation.
 
 The optional [pace guard](Pace-guard) provides advisory dispatch warnings.
+
+[Multi-pool load balancing](Pool-balance) uses weekly usage and five-hour headroom to recommend a worker pool.
 
 - [Approval tier record](Approval)
