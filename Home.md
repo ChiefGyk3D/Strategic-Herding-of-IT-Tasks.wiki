@@ -1,4 +1,4 @@
-> Generated from docs/home.md at d2549f1. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 7fa5f22. Edit the repository file, not the wiki.
 
 # Strategic Herding of IT Tasks
 
@@ -19,6 +19,7 @@ SHIT is a portable, provider-neutral set of roles, packs and habits for working 
 - [FAQ](Faq): common questions and errors.
 - [Task lifecycle](Lifecycle): states and the legal moves between them.
 - [Exit codes](Exit-codes): what each code means.
+- [Multi-framework review](Multi-framework-review) explains which frameworks apply to a change and how to document coverage.
 - [Threat model](Threat-model): boundaries and residual risks.
 - [Pre-PR review gate](Review-gate): enforce adversarial review evidence before PR creation.
 
