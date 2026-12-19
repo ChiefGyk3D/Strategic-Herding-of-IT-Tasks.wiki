@@ -1,4 +1,4 @@
-> Generated from docs/local-models.md at 90cb950. Edit the repository file, not the wiki.
+> Generated from docs/local-models.md at b36c5ad. Edit the repository file, not the wiki.
 
 # Local models
 
@@ -112,7 +112,7 @@ The client posts to `/api/generate` with `stream` false and the options
 Used today only by `shit digest` with `mode = "local"`. A down, slow or
 refusing server is not an error: you get the plain digest and the header says
 why. The full key list is in [config](Config), the rules in the
-[design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/90cb95040f63dc453ea107134c999d8e39bce970/docs/design/local-model-tier.md). Plain `http` to a host other than this
+[design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/b36c5add02b199ac0ef32a70180260e3c71394e8/docs/design/local-model-tier.md). Plain `http` to a host other than this
 machine needs `SHIT_LOCAL_MODEL_ALLOW_CLEARTEXT=1` in your environment; prefer a
 TLS front end.
 
@@ -198,7 +198,7 @@ could change state. Never let a local model's answer decide a security question,
 approve access, dismiss a finding, or choose a security control.
 
 Resilience work, including truncation guards and honest fallback reporting, is
-tracked in the project issues and the [local-model design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/90cb95040f63dc453ea107134c999d8e39bce970/docs/design/local-model-tier.md).
+tracked in the project issues and the [local-model design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/b36c5add02b199ac0ef32a70180260e3c71394e8/docs/design/local-model-tier.md).
 
 ## Troubleshooting
 
