@@ -1,4 +1,4 @@
-> Generated from docs/reviewer-tiers.md at b36c5ad. Edit the repository file, not the wiki.
+> Generated from docs/reviewer-tiers.md at 67c856c. Edit the repository file, not the wiki.
 
 # Reviewer Providers and Tiers
 

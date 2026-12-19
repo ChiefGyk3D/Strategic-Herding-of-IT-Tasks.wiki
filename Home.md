@@ -1,4 +1,4 @@
-> Generated from docs/home.md at b36c5ad. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 67c856c. Edit the repository file, not the wiki.
 
 # Strategic Herding of IT Tasks
 
@@ -20,6 +20,7 @@ SHIT is a portable, provider-neutral set of roles, packs and habits for working 
 - [Task lifecycle](Lifecycle): states and the legal moves between them.
 - [Exit codes](Exit-codes): what each code means.
 - [Threat model](Threat-model): boundaries and residual risks.
+- [Pre-PR review gate](Review-gate): enforce adversarial review evidence before PR creation.
 
 The optional [pace guard](Pace-guard) provides advisory dispatch warnings.
 

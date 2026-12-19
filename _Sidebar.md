@@ -62,6 +62,7 @@
 - [Hostile fixtures](Hostile-fixtures)
 - [Hostile revert proofs](Hostile-revert-proofs)
 - [Fail-closed hook wrapper](Failclosed)
+- [Pre-PR review gate](Review-gate)
 - [Podman isolation](Podman-isolation)
 
 - [Pace guard](Pace-guard)
