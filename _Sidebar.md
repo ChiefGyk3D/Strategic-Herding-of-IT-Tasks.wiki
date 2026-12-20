@@ -32,6 +32,7 @@
 - [Review threads](Threads)
 - [Yardstick](Yardstick)
 - [Configuration](Config)
+- [System policy](System-policy)
 - [Secrets backends](Secrets-backends)
 - [Exit codes](Exit-codes)
 

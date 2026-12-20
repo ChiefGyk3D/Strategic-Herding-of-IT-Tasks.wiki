@@ -1,4 +1,4 @@
-> Generated from docs/queue.md at 38f226c. Edit the repository file, not the wiki.
+> Generated from docs/queue.md at a23ff11. Edit the repository file, not the wiki.
 
 # Queue implementation
 

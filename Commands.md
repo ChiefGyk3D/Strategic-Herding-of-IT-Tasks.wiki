@@ -1,4 +1,4 @@
-> Generated from docs/commands.md at 38f226c. Edit the repository file, not the wiki.
+> Generated from docs/commands.md at a23ff11. Edit the repository file, not the wiki.
 
 # Command reference
 
@@ -10,6 +10,7 @@
 | `shit dispatch` | run one bounded dispatch pass | [Dispatch](#dispatch) |
 | `shit dispatch-check` | check a worker brief and client policy before launching a worker | [dispatch-check.md](Dispatch-check) |
 | `shit doctor` | check local project readiness | [doctor.md](Doctor) |
+| `shit system-policy` | check the system directory or resolve a policy file by name | [system-policy.md](System-policy) |
 | `shit queue` | inspect the queue, hold tasks or retry failed tasks | [queue.md](Queue) |
 | `shit queue enqueue` | add an open task to the queue | [queue.md](Queue) |
 | `shit queue status` | show queue state and failure counts | [queue.md](Queue) |
@@ -78,4 +79,4 @@ Dispatch defaults are CLI and idle: 100 items and 60 seconds; report: 10 items a
 
 ## Hardware-key diagnostic: needs the owner's key for the hands-on step
 
-After independent review of the diagnostic interface, run `sh tools/approval-hands-on.sh` from the repository root with a compatible physical key attached. It creates and cleans up throwaway keys and prints a notice and one line of non-secret signature facts. The output is not physical-key evidence unless the key type starts with `sk-`. The script uses fixed system tool paths; automated tests substitute tools only in a temporary copy. This is a diagnostic, not an authorization decision; see the [stage 2 plan](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/38f226cac0d00ef862cbba9a8f495ea3cf36a3cb/docs/design/hardware-key-gate-stage2-plan.md#needs-the-owners-physical-key).
+After independent review of the diagnostic interface, run `sh tools/approval-hands-on.sh` from the repository root with a compatible physical key attached. It creates and cleans up throwaway keys and prints a notice and one line of non-secret signature facts. The output is not physical-key evidence unless the key type starts with `sk-`. The script uses fixed system tool paths; automated tests substitute tools only in a temporary copy. This is a diagnostic, not an authorization decision; see the [stage 2 plan](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/a23ff1182b229739ad193a20c33e33855464c6ec/docs/design/hardware-key-gate-stage2-plan.md#needs-the-owners-physical-key).
