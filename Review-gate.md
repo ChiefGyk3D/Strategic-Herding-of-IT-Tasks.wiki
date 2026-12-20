@@ -1,4 +1,4 @@
-> Generated from docs/review-gate.md at a23ff11. Edit the repository file, not the wiki.
+> Generated from docs/review-gate.md at aca5ea4. Edit the repository file, not the wiki.
 
 # Pre-PR review gate
 

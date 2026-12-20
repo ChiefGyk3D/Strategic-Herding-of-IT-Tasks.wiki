@@ -1,4 +1,4 @@
-> Generated from docs/home.md at a23ff11. Edit the repository file, not the wiki.
+> Generated from docs/home.md at aca5ea4. Edit the repository file, not the wiki.
 
 # Strategic Herding of IT Tasks
 
@@ -22,6 +22,7 @@ SHIT is a portable, provider-neutral set of roles, packs and habits for working 
 - [Multi-framework review](Multi-framework-review) explains which frameworks apply to a change and how to document coverage.
 - [Threat model](Threat-model): boundaries and residual risks.
 - [Pre-PR review gate](Review-gate): enforce adversarial review evidence before PR creation.
+- [Pre-clone guard](Clone-guard) explains how to configure trusted hosts, repository owners and a scanner.
 
 The optional [pace guard](Pace-guard) provides advisory dispatch warnings.
 

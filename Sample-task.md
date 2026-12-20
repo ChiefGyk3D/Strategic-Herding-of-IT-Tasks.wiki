@@ -1,4 +1,4 @@
-> Generated from docs/sample-task.md at a23ff11. Edit the repository file, not the wiki.
+> Generated from docs/sample-task.md at aca5ea4. Edit the repository file, not the wiki.
 
 # Run a sample task
 
