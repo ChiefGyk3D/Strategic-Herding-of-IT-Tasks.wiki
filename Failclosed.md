@@ -1,4 +1,4 @@
-> Generated from docs/failclosed.md at 7fa5f22. Edit the repository file, not the wiki.
+> Generated from docs/failclosed.md at 38f226c. Edit the repository file, not the wiki.
 
 # Fail-closed hook wrapper
 
