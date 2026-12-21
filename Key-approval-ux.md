@@ -1,4 +1,4 @@
-> Generated from docs/key-approval-ux.md at de32470. Edit the repository file, not the wiki.
+> Generated from docs/key-approval-ux.md at 6eeb6ff. Edit the repository file, not the wiki.
 
 # Hardware-key approvals
 

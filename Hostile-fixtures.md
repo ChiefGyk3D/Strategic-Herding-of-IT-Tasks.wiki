@@ -1,4 +1,4 @@
-> Generated from docs/hostile-fixtures.md at de32470. Edit the repository file, not the wiki.
+> Generated from docs/hostile-fixtures.md at 6eeb6ff. Edit the repository file, not the wiki.
 
 # Hostile fixtures
 
