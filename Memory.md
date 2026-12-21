@@ -1,4 +1,4 @@
-> Generated from docs/memory.md at ccbcf2a. Edit the repository file, not the wiki.
+> Generated from docs/memory.md at 2ec6447. Edit the repository file, not the wiki.
 
 # Local memory
 

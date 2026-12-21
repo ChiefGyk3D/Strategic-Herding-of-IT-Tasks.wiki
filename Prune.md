@@ -1,4 +1,4 @@
-> Generated from docs/prune.md at ccbcf2a. Edit the repository file, not the wiki.
+> Generated from docs/prune.md at 2ec6447. Edit the repository file, not the wiki.
 
 # Prune
 

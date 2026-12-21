@@ -1,4 +1,4 @@
-> Generated from docs/config.md at ccbcf2a. Edit the repository file, not the wiki.
+> Generated from docs/config.md at 2ec6447. Edit the repository file, not the wiki.
 
 # Configuration
 
@@ -100,7 +100,7 @@ The settings that grant trust come from your environment, never from the reposit
 
 Before anything is sent, the text and the raw input it was made from are scanned for secret patterns and, when `SHIT_DENY_FILE` is set, for your deny-file terms; a hit, or a deny file that cannot be read, sends nothing (`sensitive-text`).
 
-The tier is used only by commands that say so (today `shit digest` with `mode = "local"`), and any refusal or failure leaves that command's plain result. See [the design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/ccbcf2a9a89189963768a72f8f73a29f395d6561/docs/design/local-model-tier.md).
+The tier is used only by commands that say so (today `shit digest` with `mode = "local"`), and any refusal or failure leaves that command's plain result. See [the design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/2ec64471856689ccc82fd394afb4958caea1f5fe/docs/design/local-model-tier.md).
 
 ## `[limits]`
 
@@ -240,9 +240,9 @@ Optional hook for long issue and pull request text; see [text-guard.md](Text-gua
 | `enabled` | `false` | Enable the guard. |
 | `mode` | `"warn"` | `warn` reports and allows; `block` denies. |
 | `max_chars` | `400` | A body longer than this needs evidence. Integer from 1 to 1000000. |
-| `local_commands` | `["ollama"]` | Command names whose run earlier in the turn counts as evidence: 1 to 16 names of letters, digits, `.`, `_` and `-`. |
+| `local_commands` | `["ollama", "llm-local"]` | Command names whose run earlier in the turn counts as evidence: 1 to 16 names of letters, digits, `.`, `_` and `-`. |
 | `marker` | `"local-llm"` | The word before `: n/a` in the opt-out line. A lowercase word of letters, digits and `-`. |
-| `allowed_reasons` | `code`, `implementation`, `state-change`, `security`, `credentials`, `verbatim` | Words the opt-out reason must contain: 1 to 32 lowercase words; `-` matches a space. |
+| `allowed_reasons` | `code`, `implementation`, `state-change`, `security`, `credentials`, `verbatim` | The opt-out reason must begin with one of these categories. Configure 1 to 32 lowercase words. A hyphen also matches a space. |
 | `log_path` | `.shit/text-guard.jsonl` | Confined decision log path (counts and labels only). |
 | `log_max_bytes` | `1048576` | Maximum log size in bytes (1 to 10000000). Logging stops at the cap; the decision continues. |
 
