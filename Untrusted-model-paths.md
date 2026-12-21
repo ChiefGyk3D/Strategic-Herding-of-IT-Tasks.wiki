@@ -1,4 +1,4 @@
-> Generated from docs/untrusted-model-paths.md at aca5ea4. Edit the repository file, not the wiki.
+> Generated from docs/untrusted-model-paths.md at 95738c6. Edit the repository file, not the wiki.
 
 # Untrusted model paths
 
@@ -7,7 +7,7 @@ model. Untrusted text includes issue text, comments, logs, web pages, continuous
 another person can write, and a previous model's output.
 
 The registry is `MODEL_PATHS` in `shit/model_paths.py`. It has one row: the optional local model client
-(`shit/local_model.py`, [design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/aca5ea4113d86d6b9b368e1700edbb75364da11c/docs/design/local-model-tier.md)). This edition has adapters that validate text and
+(`shit/local_model.py`, [design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/95738c68409bbc33ecf45102f443bb29c5055c16/docs/design/local-model-tier.md)). This edition has adapters that validate text and
 prepare command plans, but code under `shit/` does not start those commands. Preparing an argument array is not
 a model call. The local client is the only module allowed to import `http.client`, and it is off by default.
 

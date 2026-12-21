@@ -28,6 +28,7 @@
 - [privacy-scan](Privacy-scan)
 - [assets](Assets)
 - [Audit export](Audit-export)
+- [Audit chain](Audit-chain)
 - [Idle policy](Idle-policy)
 - [Review threads](Threads)
 - [Yardstick](Yardstick)
