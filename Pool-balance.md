@@ -1,4 +1,4 @@
-> Generated from docs/pool-balance.md at 6eeb6ff. Edit the repository file, not the wiki.
+> Generated from docs/pool-balance.md at a8239a2. Edit the repository file, not the wiki.
 
 # Multi-Pool Load Balancing (`shit.pool_balance`)
 
