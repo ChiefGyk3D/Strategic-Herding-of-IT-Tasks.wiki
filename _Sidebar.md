@@ -51,6 +51,7 @@
 **Models and routing**
 
 - [Local models](Local-models)
+- [Optional overflow provider](Overflow)
 - [Routing](Routing)
 - [Multi-pool load balancing](Pool-balance)
 - [Adapters](Adapters)

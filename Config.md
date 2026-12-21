@@ -1,4 +1,4 @@
-> Generated from docs/config.md at 95738c6. Edit the repository file, not the wiki.
+> Generated from docs/config.md at ccbcf2a. Edit the repository file, not the wiki.
 
 # Configuration
 
@@ -100,7 +100,7 @@ The settings that grant trust come from your environment, never from the reposit
 
 Before anything is sent, the text and the raw input it was made from are scanned for secret patterns and, when `SHIT_DENY_FILE` is set, for your deny-file terms; a hit, or a deny file that cannot be read, sends nothing (`sensitive-text`).
 
-The tier is used only by commands that say so (today `shit digest` with `mode = "local"`), and any refusal or failure leaves that command's plain result. See [the design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/95738c68409bbc33ecf45102f443bb29c5055c16/docs/design/local-model-tier.md).
+The tier is used only by commands that say so (today `shit digest` with `mode = "local"`), and any refusal or failure leaves that command's plain result. See [the design](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/ccbcf2a9a89189963768a72f8f73a29f395d6561/docs/design/local-model-tier.md).
 
 ## `[limits]`
 
@@ -214,6 +214,22 @@ Optional advisory hook; see [pace-guard.md](Pace-guard).
 | `pace_file` | none | Optional JSON source under `.shit/`; must resolve to a different path from `log_path`. |
 | `log_max_bytes` | `1048576` | Maximum log size in bytes (1 to 10000000). Logging stops at the cap; advice continues. Existing logs must have owner-only permissions. |
 | `max_age_seconds` | `1800` | Maximum age of the source in seconds, an integer from 0 to 10000000. |
+
+## `[overflow]`
+
+Optional prepaid chat-completion overflow policy; see [Optional overflow provider](Overflow). Off by default. Operator grants (`SHIT_OVERFLOW_*` environment variables) are required alongside this table and can only narrow limits.
+
+| Key | Default | Effect |
+|---|---|---|
+| `enabled` | `false` | Project opt-in; operator must also set `SHIT_OVERFLOW_ENABLED=1`. |
+| `allowed_sensitivity` | `["public"]` | Allowed prompt sensitivity labels. Only `public` is accepted; any other label fails validation. |
+| `require_approval` | `true` | Must remain `true`; every call requires an explicit approval verifier returning `True`. |
+| `prepaid_only` | `true` | Must remain `true`; every call requires atomic prepaid budget reservation. |
+| `max_request_cost_microunits` | `0` | Maximum cost per request in integer microunits (`0` to `2^63 - 1`); the lower of project and operator caps applies. |
+| `max_prompt_bytes` | `16384` | Maximum UTF-8 prompt size in bytes (`1` to `1048576`). |
+| `max_response_bytes` | `262144` | Maximum response body size in bytes (`1` to `1048576`). |
+| `max_output_tokens` | `1024` | Maximum completion output tokens (`1` to `65536`). |
+| `timeout_seconds` | `15` | Per-request wall-clock deadline in seconds (`1` to `300`). |
 
 ## `[text_guard]`
 

@@ -1,4 +1,4 @@
-> Generated from docs/system-policy.md at 95738c6. Edit the repository file, not the wiki.
+> Generated from docs/system-policy.md at ccbcf2a. Edit the repository file, not the wiki.
 
 # System policy
 

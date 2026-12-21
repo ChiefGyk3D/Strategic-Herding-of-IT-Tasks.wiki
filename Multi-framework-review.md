@@ -1,4 +1,4 @@
-> Generated from docs/multi-framework-review.md at 95738c6. Edit the repository file, not the wiki.
+> Generated from docs/multi-framework-review.md at ccbcf2a. Edit the repository file, not the wiki.
 
 # Multi-Framework Security Review Enforcement (`shit.frameworks`)
 
