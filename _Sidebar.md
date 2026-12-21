@@ -73,6 +73,8 @@
 
 - [Pace guard](Pace-guard)
 
+- [Context pressure and handoff](Context-rot)
+
 - [Text guard](Text-guard)
 
 - [Weekly quota meter](Quota)

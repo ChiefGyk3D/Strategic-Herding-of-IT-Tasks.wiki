@@ -1,4 +1,4 @@
-> Generated from docs/run.md at 2ec6447. Edit the repository file, not the wiki.
+> Generated from docs/run.md at de32470. Edit the repository file, not the wiki.
 
 # Export a task plan
 
