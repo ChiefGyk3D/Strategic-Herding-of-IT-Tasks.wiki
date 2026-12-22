@@ -1,4 +1,4 @@
-> Generated from docs/podman-isolation.md at a8239a2. Edit the repository file, not the wiki.
+> Generated from docs/podman-isolation.md at 2b0f3bd. Edit the repository file, not the wiki.
 
 # Rootless Podman worker isolation
 
@@ -88,3 +88,15 @@ client. It does not confirm container removal.
 - **Availability.** Tier 2 requires rootless Podman and requests bounded
   resources. Hosts unable to support the flags may reject the run. Verify
   enforcement on the target host. Rootless containers share the host kernel.
+
+## Stage 2 threat model and architecture
+
+Stage 2A (issue `#408`, Part of `#354`, Epic `#95`) documents the living OWASP
+Threat Dragon v2 threat model and portable implementation specification for
+Phases 2B-2D (hardened OCI image, configurable host auth and egress proxy, and
+opt-in `--backend podman` external launcher wiring):
+
+- [Tier-2 Podman worker isolation threat model](Podman-threat-model)
+  (machine-readable Threat Dragon v2 JSON:
+  [docs/threat-models/podman-worker-isolation.json](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/2b0f3bd30c64e7eed45da5d1d073e3cbb15e402f/docs/threat-models/podman-worker-isolation.json))
+- [Tier-2 Podman Stage 2 architecture specification](Podman-stage2-architecture)

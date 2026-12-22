@@ -1,4 +1,4 @@
-> Generated from docs/home.md at a8239a2. Edit the repository file, not the wiki.
+> Generated from docs/home.md at 2b0f3bd. Edit the repository file, not the wiki.
 
 # Strategic Herding of IT Tasks
 
@@ -21,6 +21,9 @@ SHIT is a portable, provider-neutral set of roles, packs and habits for working 
 - [Exit codes](Exit-codes): what each code means.
 - [Multi-framework review](Multi-framework-review) explains which frameworks apply to a change and how to document coverage.
 - [Threat model](Threat-model): boundaries and residual risks.
+- [Podman isolation](Podman-isolation): Tier-2 rootless Podman worker isolation policy and standalone launcher.
+- [Podman worker threat model](Podman-threat-model): living OWASP Threat Dragon v2 threat model (`P01`-`P14`) with CIA, STRIDE, MITRE ATT&CK, and MITRE ATLAS traceability.
+- [Podman Stage 2 architecture](Podman-stage2-architecture): portable implementation specification for Phases 2B-2D (hardened OCI image, configurable host auth/egress proxy, opt-in launcher wiring, and rollback contract).
 - [Pre-PR review gate](Review-gate): enforce adversarial review evidence before PR creation.
 - [Pre-clone guard](Clone-guard) explains how to configure trusted hosts, repository owners and a scanner.
 

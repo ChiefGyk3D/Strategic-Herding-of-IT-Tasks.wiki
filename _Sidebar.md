@@ -69,6 +69,8 @@
 - [Fail-closed hook wrapper](Failclosed)
 - [Pre-PR review gate](Review-gate)
 - [Podman isolation](Podman-isolation)
+- [Podman worker threat model](Podman-threat-model)
+- [Podman Stage 2 architecture](Podman-stage2-architecture)
 - [Pre-clone guard](Clone-guard)
 
 - [Pace guard](Pace-guard)

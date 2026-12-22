@@ -1,4 +1,4 @@
-> Generated from docs/doctor.md at a8239a2. Edit the repository file, not the wiki.
+> Generated from docs/doctor.md at 2b0f3bd. Edit the repository file, not the wiki.
 
 # Doctor
 
