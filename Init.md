@@ -1,4 +1,4 @@
-> Generated from docs/init.md at 2b0f3bd. Edit the repository file, not the wiki.
+> Generated from docs/init.md at 60334f4. Edit the repository file, not the wiki.
 
 # shit init
 

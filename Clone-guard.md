@@ -1,8 +1,8 @@
-> Generated from docs/clone-guard.md at 2b0f3bd. Edit the repository file, not the wiki.
+> Generated from docs/clone-guard.md at 60334f4. Edit the repository file, not the wiki.
 
 # Pre-clone repository guard
 
-[The policy library](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/2b0f3bd30c64e7eed45da5d1d073e3cbb15e402f/shit/clone_guard.py) parses literal commands, repository URLs, Git settings, and scanner reports without starting processes or reading files. [The runner](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/2b0f3bd30c64e7eed45da5d1d073e3cbb15e402f/scripts/clone_guard_run.py) verifies paths, probes Git configuration in each effective working directory, and runs the configured scanner on explicit request. The runner never executes the command under review.
+[The policy library](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/60334f4c81b0e6df1300cd17cd0de3b61af1b317/shit/clone_guard.py) parses literal commands, repository URLs, Git settings, and scanner reports without starting processes or reading files. [The runner](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/60334f4c81b0e6df1300cd17cd0de3b61af1b317/scripts/clone_guard_run.py) verifies paths, probes Git configuration in each effective working directory, and runs the configured scanner on explicit request. The runner never executes the command under review.
 
 ## Check a command
 
