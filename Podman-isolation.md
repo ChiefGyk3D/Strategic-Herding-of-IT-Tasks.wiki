@@ -1,4 +1,4 @@
-> Generated from docs/podman-isolation.md at 60334f4. Edit the repository file, not the wiki.
+> Generated from docs/podman-isolation.md at e89bf14. Edit the repository file, not the wiki.
 
 # Rootless Podman worker isolation
 
@@ -108,5 +108,5 @@ opt-in `--backend podman` external launcher wiring):
 
 - [Tier-2 Podman worker isolation threat model](Podman-threat-model)
   (machine-readable Threat Dragon v2 JSON:
-  [docs/threat-models/podman-worker-isolation.json](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/60334f4c81b0e6df1300cd17cd0de3b61af1b317/docs/threat-models/podman-worker-isolation.json))
+  [docs/threat-models/podman-worker-isolation.json](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/e89bf142b136a7fdabbb96477013688d9326a48e/docs/threat-models/podman-worker-isolation.json))
 - [Tier-2 Podman Stage 2 architecture specification](Podman-stage2-architecture)

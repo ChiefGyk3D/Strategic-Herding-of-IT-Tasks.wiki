@@ -1,4 +1,4 @@
-> Generated from docs/context-rot.md at 60334f4. Edit the repository file, not the wiki.
+> Generated from docs/context-rot.md at e89bf14. Edit the repository file, not the wiki.
 
 # Context pressure and session handoff
 

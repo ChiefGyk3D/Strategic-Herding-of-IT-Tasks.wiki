@@ -1,10 +1,10 @@
-> Generated from docs/podman-threat-model.md at 60334f4. Edit the repository file, not the wiki.
+> Generated from docs/podman-threat-model.md at e89bf14. Edit the repository file, not the wiki.
 
 # Tier-2 Podman worker isolation threat model
 
 > **Status: Phase 2A living baseline (issue #408, Part of #354, Epic #95).**
 > This document is the human-readable companion to the machine-readable OWASP Threat Dragon v2 model in
-> [docs/threat-models/podman-worker-isolation.json](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/60334f4c81b0e6df1300cd17cd0de3b61af1b317/docs/threat-models/podman-worker-isolation.json)
+> [docs/threat-models/podman-worker-isolation.json](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/e89bf142b136a7fdabbb96477013688d9326a48e/docs/threat-models/podman-worker-isolation.json)
 > and the Phase 2B-2D engineering specification in [Tier-2 Podman Stage 2 architecture](Podman-stage2-architecture).
 > Every control below is marked **V** (verified in code/tests on `main` today), **P** (planned for Phases 2B-2D with named verification gates), or **I** (inferred or external to this repository).
 > This threat model is a ranked analysis of abuse cases and verification gates, not a complete security audit.

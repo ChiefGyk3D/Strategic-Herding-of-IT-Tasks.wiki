@@ -1,4 +1,4 @@
-> Generated from docs/audit-chain.md at 60334f4. Edit the repository file, not the wiki.
+> Generated from docs/audit-chain.md at e89bf14. Edit the repository file, not the wiki.
 
 # Local audit chain
 

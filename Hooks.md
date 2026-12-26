@@ -1,4 +1,4 @@
-> Generated from docs/hooks.md at 60334f4. Edit the repository file, not the wiki.
+> Generated from docs/hooks.md at e89bf14. Edit the repository file, not the wiki.
 
 # Repository privacy hook
 

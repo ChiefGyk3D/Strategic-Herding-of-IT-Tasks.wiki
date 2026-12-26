@@ -1,11 +1,11 @@
-> Generated from docs/podman-stage2-architecture.md at 60334f4. Edit the repository file, not the wiki.
+> Generated from docs/podman-stage2-architecture.md at e89bf14. Edit the repository file, not the wiki.
 
 # Tier-2 Podman Stage 2 architecture specification
 
 > **Status: Phase 2A implementation-ready portable engineering specification (issue #408, Part of #354, Epic #95).**
 > Builds directly on Stage 1 (`shit/podman.py`, `scripts/podman_run.py`, `docs/podman-isolation.md`), configurable root-owned system policy (`shit/system_policy.py`), and the append-only audit chain (`shit/audit_chain.py`).
 > Every control in this specification traces to a ranked threat (`P01`-`P14`) in [Tier-2 Podman worker isolation threat model](Podman-threat-model) and
-> [docs/threat-models/podman-worker-isolation.json](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/60334f4c81b0e6df1300cd17cd0de3b61af1b317/docs/threat-models/podman-worker-isolation.json).
+> [docs/threat-models/podman-worker-isolation.json](https://github.com/ChiefGyk3D/Strategic-Herding-of-IT-Tasks/blob/e89bf142b136a7fdabbb96477013688d9326a48e/docs/threat-models/podman-worker-isolation.json).
 
 ## Goals and non-goals
 
